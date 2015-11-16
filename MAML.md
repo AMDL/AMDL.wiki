@@ -1,4 +1,4 @@
-# Map MAML to AMDL
+# MAML
 
 ## Goal
 
