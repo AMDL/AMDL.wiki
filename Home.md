@@ -20,11 +20,11 @@ Combine the power of Sandcastle with the elegance of Markdown.
 
 ## Which Sandcastle?
 
-[Sandcastle Help File Builder](http://github.com/EWSoftware/SHFB).
+[Sandcastle Help File Builder](http://github.com/EWSoftware/SHFB), a.k.a SHFB.
 
 ## Which Markdown?
 
-[GitHub flavored](https://help.github.com/articles/github-flavored-markdown/).
+[GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/), a.k.a. GFM, with [some extensions and restrictions](Markdown).
 
 ## Why AMDL?
 
