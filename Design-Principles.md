@@ -10,4 +10,4 @@ If it works for [Pandoc](http://pandoc.org/README.html#pandocs-markdown), it'd p
 
 ## 3. Avoid HTML wherever possible.
 
-See Principle 1. Markdown was invented to ease the pain of HTML. AMDL must protect its users from the perils of markup, as long as such protection does not conflict with Principle 1 or Principle 2.
+AMDL must protect its users from the perils of markup, as long as such protection does not conflict with Principle 1 or Principle 2.
