@@ -4,10 +4,13 @@
 
 Combine the power of Sandcastle with the elegance of Markdown.
 
-## Progress
+## Design Principles
 
-* This site was built *(semi-automatically)* from AMDL using [amdl2maml](amdl2maml).
-* [[Design Principles]] formulated.
+1. AMDL is Markdown
+2. Don't reinvent the wheel
+3. Avoid HTML wherever possible
+
+Detailed [here](Design-Principles).
 
 ## Roadmap
 
@@ -21,11 +24,11 @@ Combine the power of Sandcastle with the elegance of Markdown.
 
 ## Which Sandcastle?
 
-[Sandcastle Help File Builder](http://github.com/EWSoftware/SHFB), a.k.a SHFB.
+[SHFB], a.k.a SHFB.
 
 ## Which Markdown?
 
-[GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/), a.k.a. GFM, with [some extensions and restrictions](Markdown).
+[GFM], a.k.a. GFM, with [some extensions and restrictions](Markdown).
 
 ## Why AMDL?
 
@@ -45,3 +48,6 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
 **Note:** The preceding section is embedded HTML. It should be changed to a MAML definition list.
 
 **Note:** This and the preceding note should be changed to MAML alerts.
+
+[SHFB]: http://github.com/EWSoftware/SHFB "Sandcastle Help File Builder"
+[GFM]: https://help.github.com/articles/github-flavored-markdown/ "GitHub Flavored Markdown"

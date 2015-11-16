@@ -2,7 +2,7 @@
 
 ## 1. AMDL is Markdown.
 
-If it produces unexpected results when rendered on GitHub, it's broken.
+If it produces unexpected results when rendered on [gollum](https://github.com/gollum/gollum), it's broken.
 
 ## 2. Don't reinvent the wheel.
 
