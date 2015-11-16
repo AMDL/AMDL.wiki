@@ -39,4 +39,6 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
     <dd>That one's <a href="http://www.amd.com" target="_blank">taken as well</a>.</dd>
   </dl>
 
-**Note:** The above section is embedded HTML. Is there a ``definitionTable`` in Markdown?
+**Note:** The preceding section is embedded HTML. It should be changed to a MAML definition list.
+
+**Note:** This and the preceding note should be changed to a MAML alert.
