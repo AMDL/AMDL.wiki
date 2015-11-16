@@ -7,6 +7,7 @@ Combine the power of Sandcastle with the elegance of Markdown.
 ## Progress
 
 * This site was built *(semi-automatically)* from AMDL using [amdl2maml](amdl2maml).
+* [[Design Principles]] formulated.
 
 ## Roadmap
 
