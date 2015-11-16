@@ -10,7 +10,7 @@ Combine the power of Sandcastle with the elegance of Markdown.
 
 ## Roadmap
 
-* [Map MAML to AMDL](MapMAMLtoAMDL)
+* [Map MAML to AMDL](MAML)
 * [Convert AMDL to MAML](amdl2maml)
 * Fork BuildAssembler into an AMDL BuildAssembler
 * Have SHFB adopt the AMDL BuildAssembler
