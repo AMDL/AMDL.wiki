@@ -1,0 +1,41 @@
+# AMDL
+
+## Goal
+
+Combine the power of Sandcastle with the elegance of Markdown.
+
+## Progress
+
+* This site was built *(semi-automatically)* from AMDL using [amdl2maml](amdl2maml).
+
+## Roadmap
+
+* [Map MAML to AMDL](MapMAMLtoAMDL)
+* [Convert AMDL to MAML](amdl2maml)
+* Fork BuildAssembler into an AMDL BuildAssembler
+* Have SHFB adopt the AMDL BuildAssembler
+* Have SHFB drop support for the MAML BuildAssembler
+* Watch MAML die and piss on its grave
+
+## Which Sandcastle?
+
+[Sandcastle Help File Builder](http://github.com/EWSoftware/SHFB).
+
+## Which Markdown?
+
+[GitHub flavored](https://help.github.com/articles/github-flavored-markdown/).
+
+## Why AMDL?
+
+AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML and MD.
+
+  <dl>
+    <dt>Why not MAMDL?</dt>
+    <dd>It isn't created by Microsoft.</dd>
+    <dt>Why not AML?</dt>
+    <dd>That's the MAML file extension.</dd>
+    <dt>Why not AMD?</dt>
+    <dd>That one is taken as well.</dd>
+  </dl>
+
+**Note:** The above section is embedded HTML. Is there a ``definitionTable`` in Markdown?
