@@ -39,7 +39,7 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
     <dt>Why not AMD?</dt>
     <dd>That one's taken as well.</dd>
     <dt>Isn't AMDL also taken?</dt>
-    <dd>Advanced Micronic Devices Ltd. are hardly a competition.</dd>
+    <dd>Advanced Micronic Devices Ltd. are hardly competition.</dd>
   </dl>
 
 **Note:** The preceding section is embedded HTML. It should be changed to a MAML definition list.
