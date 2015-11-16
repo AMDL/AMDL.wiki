@@ -41,4 +41,4 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
 
 **Note:** The preceding section is embedded HTML. It should be changed to a MAML definition list.
 
-**Note:** This and the preceding note should be changed to a MAML alert.
+**Note:** This and the preceding note should be changed to MAML alerts.
