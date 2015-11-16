@@ -6,7 +6,7 @@ Map the [known MAML](http://ewsoftware.github.io/MAMLGuide) to AMDL.
 
 ## Progress
 
-* Created this page.
+* Page created.
 
 ## Roadmap
 
