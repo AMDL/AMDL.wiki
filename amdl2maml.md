@@ -2,7 +2,7 @@
 
 ## Goal
 
-A shim to feed AMDL conceptual topics into existing tools (i.e., Sandcastle).
+Create a shim to feed AMDL conceptual topics into existing tools (i.e., Sandcastle).
 
 ## Progress
 
