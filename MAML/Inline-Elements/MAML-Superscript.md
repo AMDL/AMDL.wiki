@@ -1,0 +1,21 @@
+# <superscript>
+
+## AMDL Counterpart
+
+[Superscript](Superscript):
+	
+```AMDL
+    E = mc^2^
+```
+	
+## amdl2maml Support
+
+Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
+
+## See Also
+
+### Other Resources
+[Superscript](Superscript)
+[](Inline-Elements)
+
+[Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc: superscripts and subscripts"

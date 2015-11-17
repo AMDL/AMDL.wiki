@@ -1,0 +1,28 @@
+# &lt;legacyBold&gt;
+
+## AMDL Counterpart
+
+[](Strong-Emphasis)
+
+```AMDL
+This is a **strong emphasis**.
+```
+
+```AMDL
+This also __works__.
+```
+
+```AMDL
+This ** doesn't **.
+```
+
+## amdl2maml Support
+
+Completed.
+
+## See Also
+
+### Other Resources
+[](Strong-Emphasis)
+[](MAML-LegacyItalic)
+[](Inline-Elements)

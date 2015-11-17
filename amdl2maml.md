@@ -2,14 +2,40 @@
 
 ## Goal
 
-Create a shim to feed AMDL conceptual topics into existing tools (i.e., Sandcastle).
+Create a shim to feed AMDL conceptual topics into existing tools (i.e., SHFB).
 
-## Progress
+## About
 
-* This site was built *(semi-automatically)* from AMDL using amdl2maml.
+This site is built *(semi-automatically)* from AMDL.
 
-## Roadmap
+``amdl2maml`` uses a [fork](https://github.com/AMDL/CommonMark.NET) of [CommonMark.NET](https://github.com/Knagis/CommonMark.NET).
 
-* Automate ContentLayout creation
-* Clean up the code
-* Add support for missing tags
+It also feeds the documentation project, since SHFB won't build one with no Documentation Sources.
+
+## Status
+
+At the moment ``amdl2maml`` supports the following AMDL syntax elements:
+
+1. Sections and subsections from both ATX and SEText headers.
+1. Fenced, indented and inline code.
+1. Ordered, bulleted and unbulleted lists.
+1. Paragraphs, soft line breaks and quotes.
+1. Inline external and conceptual links.
+1. _See Also_'s from references and crafted sections.
+1. [](Emphasis) and [](Strong-Emphasis).
+1. [](Subscript) and [](Superscript).
+1. Block and inline HTML.
+
+The following is an **incomplete** list of missing elements:
+
+1. Reference link.
+1. Automatic outline.
+1. Table.
+1. [](Definition-List).
+
+Ideally, ``amdl2maml`` should be able to produce an SHFB project without human intervention. Right now it can only read/write the content layout XML.
+
+## See Also
+
+[](maml2amdl)
+[AMDL fork of CommonMark.NET](https://github.com/AMDL/CommonMark.NET)

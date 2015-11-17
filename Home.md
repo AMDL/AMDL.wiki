@@ -6,9 +6,9 @@ Combine the power of Sandcastle with the elegance of Markdown.
 
 ## Design Principles
 
-1. AMDL is Markdown
-2. Don't reinvent the wheel
-3. Avoid HTML wherever possible
+1. AMDL is Markdown.
+2. Don't reinvent the wheel.
+3. Avoid HTML wherever possible.
 
 Detailed [here](Design-Principles).
 
@@ -45,9 +45,9 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
     <dd>Advanced Micronic Devices Ltd. are hardly competition.</dd>
   </dl>
 
-**Note:** The preceding section is embedded HTML. It should be changed to a MAML definition list.
+**Note:** The preceding section is embedded HTML. It should be changed to a [](Definition-List).
 
-**Note:** This and the preceding note should be changed to MAML alerts.
+**Note:** This and the preceding note should be changed to alerts.
 
 [SHFB]: http://github.com/EWSoftware/SHFB "Sandcastle Help File Builder"
 [GFM]: https://help.github.com/articles/github-flavored-markdown/ "GitHub Flavored Markdown"
