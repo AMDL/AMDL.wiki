@@ -43,6 +43,8 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
     <dd>That one's taken as well.</dd>
     <dt>Isn't AMDL also taken?</dt>
     <dd>Advanced Micronic Devices Ltd. are hardly competition.</dd>
+    <dt>Wasn't it something I studied in college?</dt>
+    <dd>Nope, you'd need L<sub>A</sub>T<sub>E</sub>X for <a href="https://en.wikipedia.org/wiki/Amdahl%27s_law" target="_blank">that</a>.</dd>
   </dl>
 
 **Note:** The preceding section is embedded HTML. It should be changed to a [](Definition-List).
