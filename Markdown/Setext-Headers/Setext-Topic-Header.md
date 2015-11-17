@@ -3,8 +3,7 @@ This topic details the syntax and the AMDL semantics of the Setext-style topic h
 Setext-Style Topic Header
 =========================
 
-Function
---------
+## Function
 
 A Setext-style topic header serves the following purposes:
 
@@ -12,26 +11,22 @@ A Setext-style topic header serves the following purposes:
 1. Signify the termination of the topic's summary, if present.
 1. Indicate that a topic's outline should be generated.
 
-Syntax
-------
+## Syntax
 
 A line of text followed by a row of `=` signs.
 
-Example
--------
+## Example
 
 ```AMDL
 Setext-Style Topic Header
 =========================
 ```
 
-Example Output
---------------
+## Example Output
 
 This topic's header.
 
-Notes
------
+## Notes
 
 ### Implementation
 A Setext-style topic header indicates that a topic outline _should_ be generated.

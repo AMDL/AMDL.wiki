@@ -1,7 +1,6 @@
 This topic details the syntax and the AMDL semantics of the Setext-style section header.
 
-Setext-Style Section Header
-===========================
+# Setext-Style Section Header
 
 ## Function
 
