@@ -28,7 +28,7 @@ Setext-Style Topic Header
 Example Output
 --------------
 
-This topic.
+This topic's header.
 
 Notes
 -----

@@ -25,7 +25,7 @@ Notes
 
 ## Example Output
 
-[The following section](#Notes).
+The following section.
 
 Notes
 -----
