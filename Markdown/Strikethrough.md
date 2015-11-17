@@ -6,7 +6,7 @@ Strikethrough is not part of AMDL for three reasons:
 
 1. It is not part of standard Markdown.
 2. No MAML counterpart is known to exist.
-3. A trivial workaround exists, see below.
+3. A trivial workaround exists, see [below](#Workaround).
 
 ## amdl2maml Support
 

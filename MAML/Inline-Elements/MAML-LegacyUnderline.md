@@ -6,7 +6,7 @@ This element is unmapped for three reasons:
 
 1. No standard Markdown counterpart exists.
 1. The MAML schema discourages authors from using this element (note the _legacy_ part).
-1. A trivial workaround exists, see below.
+1. A trivial workaround exists, see [below](#Workaround).
 
 ## Workaround
 
