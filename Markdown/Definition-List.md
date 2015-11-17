@@ -23,4 +23,4 @@ Far away. Pending signifact parser modification.
 [](MAML-DefinitionTable)
 [](Markdown)
 
-[Pandoc]: http://pandoc.org/README.html#definition-lists "Pandoc: Definition lists"
+[Pandoc]: http://pandoc.org/README.html#definition-lists "Pandoc's Markdown: Definition Lists"

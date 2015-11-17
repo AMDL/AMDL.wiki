@@ -1,10 +1,16 @@
 # Strikethrough
 
-Strikethrough, a.k.a strikeout, is not part of AMDL for three reasons:
+~~Strikethrough, a.k.a strikeout, lets mark anything as deleted, including itself.~~
+
+Strikethrough is not part of AMDL for three reasons:
 
 1. It is not part of standard Markdown.
 2. No MAML counterpart is known to exist.
 3. A trivial workaround exists, see below.
+
+## amdl2maml Support
+
+Present, just to make this more interesting.
 
 ## Workaround
 
@@ -16,6 +22,5 @@ Strikethrough, a.k.a strikeout, is not part of AMDL for three reasons:
 
 ### Related Resources
 
-[GFM]: https://help.github.com/articles/github-flavored-markdown/ "GitHub Flavored Markdown"
-
+[Pandoc]: http://pandoc.org/README.html#strikeout "Pandoc's Markdown: Strikeout"
 [](Markdown)

@@ -1,21 +1,30 @@
 # Markdown
 
-The topics in this section will detail AMDL-specific Markdown syntax.
+The topics in this section will detail AMDL Markdown syntax and its differences from Pandoc's Markdown (PM).
 
-## Standard Elements
+## Elements Shared by AMDL and PM
 
-* [](Emphasis)
-* [](Strong-Emphasis)
-
-## Elements Added On Top of GFM
+* ATX-Style Headers
 * [](Definition-List)
+* [](Emphasis)
 * [](Subscript)
 * [](Superscript)
+* [](Strong-Emphasis)
+* ...
 
-## Elements Removed from GFM
+## PM Elements with Special Meaning in AMDL
+
+* SEText-Style Headers
+
+## AMDL Elements Not Present in PM
+* ...
+
+## PM Elements Not Present in AMDL
 * [](Strikethrough)
+* ...
 
 ## See Also
 ### Related Resources
 
+[Pandoc]: http://pandoc.org/README.html "Pandoc's Markdown"
 [](MAML)

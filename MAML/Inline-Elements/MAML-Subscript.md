@@ -19,4 +19,4 @@ Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscri
 [Subscript](Subscript)
 [](Inline-Elements)
 
-[Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc: superscripts and subscripts"
+[Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc's Markdown: Superscripts and Subscripts"

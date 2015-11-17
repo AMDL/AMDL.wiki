@@ -25,4 +25,4 @@ AMDL must protect its users from the perils of markup, _as long as such protecti
 * [](MAML-LegacyUnderline)
 
 [gollum]: https://github.com/gollum/gollum "gollum on GitHub"
-[Pandoc]: http://pandoc.org/README.html#pandocs-markdown "Pandoc Markdown"
+[Pandoc]: http://pandoc.org/README.html#pandocs-markdown "Pandoc's Markdown"

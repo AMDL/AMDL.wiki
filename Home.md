@@ -28,7 +28,7 @@ Detailed [here](Design-Principles).
 
 ## Which Markdown?
 
-[GFM], a.k.a. GFM, with [some extensions and restrictions](Markdown).
+[Pandoc], a.k.a. PM, with [extensions, restrictions, and interpretations](Markdown).
 
 ## Why AMDL?
 
@@ -50,4 +50,4 @@ AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML
 **Note:** This and the preceding note should be changed to alerts.
 
 [SHFB]: http://github.com/EWSoftware/SHFB "Sandcastle Help File Builder"
-[GFM]: https://help.github.com/articles/github-flavored-markdown/ "GitHub Flavored Markdown"
+[Pandoc]: http://pandoc.org/README.html "Pandoc's Markdown"
