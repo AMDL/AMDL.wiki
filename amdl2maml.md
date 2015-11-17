@@ -16,12 +16,13 @@ It also feeds the documentation project, since SHFB won't build one with no Docu
 
 At the moment ``amdl2maml`` supports the following AMDL syntax elements:
 
-1. Sections and subsections from both ATX and SEText headers.
+1. Sections and subsections from both [ATX-](ATX-Headers) and [Setext-](Setext-Headers)style headers.
+1. Topic summaries, introductions and auto-outlines from [](Setext-Headers).
 1. Fenced, indented and inline code.
 1. Ordered, bulleted and unbulleted lists.
 1. Paragraphs, soft line breaks and quotes.
-1. Inline external and conceptual links.
-1. _See Also_'s from references and crafted sections.
+1. Inline conceptual, internal and external links.
+1. _See Also_ sections from references and crafted sections.
 1. [](Emphasis) and [](Strong-Emphasis).
 1. [](Subscript) and [](Superscript).
 1. Block and inline HTML.
@@ -29,7 +30,6 @@ At the moment ``amdl2maml`` supports the following AMDL syntax elements:
 The following is an **incomplete** list of missing elements:
 
 1. Reference link.
-1. Automatic outline.
 1. Table.
 1. [](Definition-List).
 

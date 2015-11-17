@@ -25,7 +25,7 @@ Notes
 
 ## Example Output
 
-This topic's [Notes section](#Notes).
+[The following section](#Notes).
 
 Notes
 -----
@@ -40,7 +40,7 @@ AMDL does not permit inline formatting in headers.
 amdl2maml Support
 -----------------
 
-In progress.
+Completed.
 
 ## See Also
 ### Related Resources
