@@ -42,7 +42,7 @@ amdl2maml Support
 Completed.
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](ATX-Section-Header)
 [](Setext-Topic-Header)

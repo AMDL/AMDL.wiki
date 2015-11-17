@@ -28,7 +28,7 @@ the differences between AMDL and [PM].
 * ...
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](MAML)
 

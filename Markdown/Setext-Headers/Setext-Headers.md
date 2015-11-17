@@ -10,7 +10,7 @@ Select one of the topics below to learn more about a particular Setext-stlye hea
 * [](Setext-Section-Header)
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](Markdown)
 [](ATX-Headers)

@@ -41,7 +41,7 @@ amdl2maml Support
 Completed, save for topic title assignment.
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](ATX-Topic-Header)
 [](Setext-Section-Header)

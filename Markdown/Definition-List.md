@@ -19,7 +19,7 @@ Far away. Pending signifact parser modification.
 
 ## See Also
 
-### Related Resources
+### Other Resources
 [](MAML-DefinitionTable)
 [](Markdown)
 

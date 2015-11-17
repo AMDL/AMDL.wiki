@@ -10,7 +10,7 @@ Select one of the topics below to learn more about a particular ATX-stlye header
 * [](ATX-Section-Header)
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](Markdown)
 [](Setext-Headers)

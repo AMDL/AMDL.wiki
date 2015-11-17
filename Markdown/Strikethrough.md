@@ -20,7 +20,7 @@ Present, just to make this more interesting.
 
 ## See Also
 
-### Related Resources
+### Other Resources
 
 [Pandoc]: http://pandoc.org/README.html#strikeout "Pandoc's Markdown: Strikeout"
 [](Markdown)

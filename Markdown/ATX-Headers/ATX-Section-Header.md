@@ -34,7 +34,7 @@ AMDL does not permit inline formatting in headers.
 Completed.
 
 ## See Also
-### Related Resources
+### Other Resources
 
 [](Setext-Section-Header)
 [](ATX-Topic-Header)
