@@ -12,7 +12,7 @@ Select one of the topics below to learn more about a particular Setext-stlye hea
 ## See Also
 ### Other Resources
 
-[](Markdown)
+[](Headers)
 [](ATX-Headers)
 
 [Pandoc]: http://pandoc.org/README.html#setext-style-headers "Pandoc's Markdown: Setext-Style Headers"

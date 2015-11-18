@@ -12,7 +12,7 @@ Select one of the topics below to learn more about a particular ATX-stlye header
 ## See Also
 ### Other Resources
 
-[](Markdown)
+[](Headers)
 [](Setext-Headers)
 
 [Pandoc]: http://pandoc.org/README.html#atx-style-headers "Pandoc's Markdown: ATX-Style Headers"
