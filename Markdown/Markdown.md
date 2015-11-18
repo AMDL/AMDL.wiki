@@ -10,6 +10,7 @@ the differences between AMDL and [PM].
 * [](ATX-Headers)
 * [](Definition-List)
 * [](Emphasis)
+* [](Images)
 * [](Subscript)
 * [](Superscript)
 * [](Strong-Emphasis)
