@@ -18,6 +18,6 @@ Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscri
 ## See Also
 ### Other Resources
 [Subscript](Subscript)
-[](Inline-Elements)
+[](MAML-Inline-Elements)
 
 [Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc's Markdown: Superscripts and Subscripts"

@@ -5,10 +5,10 @@ their mapping to AMDL (if any), and the level of support provided for them by [a
 
 ## MAML
 
-* [](File-Types)
-* [](Block-Elements)
-* [](Inline-Elements)
-* [](Media-Elements)
+* [](MAML-File-Types)
+* [](MAML-Block-Elements)
+* [](MAML-Inline-Elements)
+* [](MAML-Media-Elements)
 
 ## See Also
 ### Other Resources

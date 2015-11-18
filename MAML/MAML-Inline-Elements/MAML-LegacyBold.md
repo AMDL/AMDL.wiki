@@ -27,4 +27,4 @@ Completed.
 ### Other Resources
 [](Strong-Emphasis)
 [](MAML-LegacyItalic)
-[](Inline-Elements)
+[](MAML-Inline-Elements)

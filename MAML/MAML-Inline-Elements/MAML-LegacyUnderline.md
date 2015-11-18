@@ -19,4 +19,4 @@ N/A.
 
 ## See Also
 ### Other Resources
-[](Inline-Elements)
+[](MAML-Inline-Elements)

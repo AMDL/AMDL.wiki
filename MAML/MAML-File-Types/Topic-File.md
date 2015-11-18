@@ -29,6 +29,6 @@ Quote the [MAML Guide]:
 ## See Also
 
 ### Other Resources
-[](File-Types)
+[](MAML-File-Types)
 
 [MAML Guide]: http://ewsoftware.github.io/MAMLGuide "Sandcastle MAML Guide"

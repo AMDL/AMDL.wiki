@@ -27,4 +27,4 @@ Completed.
 ### Other Resources
 [](Emphasis)
 [](MAML-LegacyBold)
-[](Inline-Elements)
+[](MAML-Inline-Elements)
