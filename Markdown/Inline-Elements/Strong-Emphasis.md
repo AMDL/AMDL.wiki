@@ -1,6 +1,6 @@
 # Strong Emphasis
 
-## Examples:
+## Examples
 
 ```AMDL
 This is a **strong emphasis**.
@@ -14,7 +14,7 @@ This also __works__.
 This ** doesn't **.
 ```
 
-## Example Output:
+## Example Output
 
 This is a **strong emphasis**.
 

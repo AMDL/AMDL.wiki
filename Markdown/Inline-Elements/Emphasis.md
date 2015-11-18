@@ -1,6 +1,6 @@
 # Emphasis
 
-## Examples:
+## Examples
 
 ```AMDL
 This text is *emphasized*.
@@ -14,7 +14,7 @@ This also _works_.
 This * doesn't *.
 ```
 
-## Example Output:
+## Example Output
 
 This text is *emphasized*.
 

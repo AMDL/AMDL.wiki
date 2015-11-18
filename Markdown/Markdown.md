@@ -7,15 +7,15 @@ the differences between AMDL and [PM].
 
 ## Elements Shared by AMDL and PM
 
-* [](Definition-List)
 * [](Headers)
+* [](Block-Elements)
 * [](Inline-Elements)
 * [](Images)
 * Horizontal Rule
 * ...
 
 ## AMDL Elements Not Present in PM
-* ...
+* ?
 
 ## PM Elements Not Present in AMDL
 
