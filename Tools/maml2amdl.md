@@ -1,4 +1,6 @@
-# maml2amdl
+# MAML to AMDL Converter
+
+This topic describes the MAML to AMDL Converter, a.k.a. ``maml2amdl``.
 
 ## Goal
 
@@ -11,3 +13,4 @@ Page created.
 ## See Also
 
 [](amdl2maml)
+[](Tools)
