@@ -18,8 +18,8 @@ the differences between AMDL and [PM].
 * ...
 
 ## PM Elements Not Present in AMDL
-* [](Strikethrough)
-* ...
+
+* [](Removed-Elements)
 
 ## See Also
 ### Other Resources

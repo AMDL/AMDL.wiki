@@ -23,4 +23,4 @@ Present, just to make this more interesting.
 ### Other Resources
 
 [Pandoc]: http://pandoc.org/README.html#strikeout "Pandoc's Markdown: Strikeout"
-[](Markdown)
+[](Removed-Elements)
