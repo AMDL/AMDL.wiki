@@ -4,6 +4,8 @@
 
 [](Emphasis)
 
+## Examples
+
 ```AMDL
 This text is *emphasized*.
 ```

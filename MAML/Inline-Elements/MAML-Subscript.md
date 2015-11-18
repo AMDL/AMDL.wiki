@@ -2,8 +2,10 @@
 
 ## AMDL Counterpart
 
-[Subscript](Subscript):
-	
+[Subscript](Subscript)
+
+## Example
+
 ```AMDL
 	The most widely known chemical reaction is 
     2H~2~ + O~2~ -> 2H~2~O
@@ -14,7 +16,6 @@
 Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
 
 ## See Also
-
 ### Other Resources
 [Subscript](Subscript)
 [](Inline-Elements)

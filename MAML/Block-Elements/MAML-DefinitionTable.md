@@ -3,11 +3,15 @@
 ## AMDL Counterpart
 
 [Definition List](Definition-List)
-	
+
+## Example
+
 ```AMDL
 Term
 :	Definition
 ```
+
+## Notes
 
 The `address` attribute is unmapped.
 

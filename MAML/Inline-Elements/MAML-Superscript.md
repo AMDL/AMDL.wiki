@@ -2,8 +2,10 @@
 
 ## AMDL Counterpart
 
-[Superscript](Superscript):
-	
+[Superscript](Superscript)
+
+## Example
+
 ```AMDL
     E = mc^2^
 ```
@@ -13,7 +15,6 @@
 Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
 
 ## See Also
-
 ### Other Resources
 [Superscript](Superscript)
 [](Inline-Elements)

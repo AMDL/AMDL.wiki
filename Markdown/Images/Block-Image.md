@@ -1,6 +1,5 @@
 # Block Image
 
-
 ## Syntax
 
 A line solely containing an image link, preceded by a blank line.
@@ -28,6 +27,7 @@ Completed, save for alt text.
 
 ## See Also
 ### Other Resources
+[](MAML-MediaLink)
 [](Inline-Image)
 [](Images)
 

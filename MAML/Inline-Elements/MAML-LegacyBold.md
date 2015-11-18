@@ -4,6 +4,8 @@
 
 [](Strong-Emphasis)
 
+## Examples
+
 ```AMDL
 This is a **strong emphasis**.
 ```
