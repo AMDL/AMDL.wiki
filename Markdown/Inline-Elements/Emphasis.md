@@ -31,4 +31,4 @@ Completed.
 ### Other Resources
 [](MAML-LegacyItalic)
 [](Strong-Emphasis)
-[](Markdown)
+[](Inline-Elements)

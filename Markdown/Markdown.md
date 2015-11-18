@@ -8,12 +8,9 @@ the differences between AMDL and [PM].
 ## Elements Shared by AMDL and PM
 
 * [](Definition-List)
-* [](Emphasis)
 * [](Headers)
+* [](Inline-Elements)
 * [](Images)
-* [](Subscript)
-* [](Superscript)
-* [](Strong-Emphasis)
 * Horizontal Rule
 * ...
 
