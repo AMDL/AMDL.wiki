@@ -11,6 +11,7 @@ the differences between AMDL and [PM].
 * [](Definition-List)
 * [](Emphasis)
 * [](Images)
+* [](Setext-Headers)
 * [](Subscript)
 * [](Superscript)
 * [](Strong-Emphasis)
@@ -19,7 +20,6 @@ the differences between AMDL and [PM].
 ## PM Elements with Special Semantics in AMDL
 
 * Horizontal Rule
-* [](Setext-Headers)
 
 ## AMDL Elements Not Present in PM
 * ...

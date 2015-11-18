@@ -8,6 +8,8 @@ An ATX-style topic header serves the following purposes:
 
 1. Assign the topic's title with the header's text.
 1. Signify the termination of the topic's summary, if present.
+1. Indicate whether a topic's outline should be generated.
+1. Optionally indicate the topic outline level.
 
 ## Syntax
 
@@ -30,7 +32,7 @@ AMDL does not permit inline formatting in headers.
 
 ## amdl2maml Support
 
-Completed, save for topic title assignment.
+Completed, save for outline indication and topic title assignment.
 
 ## See Also
 ### Other Resources

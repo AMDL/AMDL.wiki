@@ -9,6 +9,8 @@ An ATX-style section header serves the following purposes:
 1. Assign the section's title with the header's text.
 1. Signify the termination of the topic's introduction, if present.
 1. Signify the opening of a new section.
+1. Indicate whether a section's outline should be generated.
+1. Optionally indicate the section outline level.
 
 ## Syntax
 
@@ -31,7 +33,7 @@ AMDL does not permit inline formatting in headers.
 
 ## amdl2maml Support
 
-Completed.
+Completed, save for outline indication.
 
 ## See Also
 ### Other Resources
