@@ -12,8 +12,6 @@ This site is built *(semi-automatically)* from AMDL.
 
 ``amdl2maml`` uses a [fork](https://github.com/AMDL/CommonMark.NET) of [CommonMark.NET](https://github.com/Knagis/CommonMark.NET).
 
-It also feeds the documentation project, since SHFB won't build one with no Documentation Sources.
-
 ## Status
 
 At the moment ``amdl2maml`` supports the following AMDL syntax elements:
