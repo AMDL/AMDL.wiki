@@ -5,5 +5,5 @@
 * [](Definition-List)
 
 ## See Also
-### Other Resources
+### Concepts
 [](Markdown)

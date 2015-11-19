@@ -10,6 +10,6 @@ The topics in this section detail the syntax and the AMDL semantics of inline el
 * [](Strong-Emphasis)
 
 ## See Also
-### Other Resources
 
+### Concepts
 [](Markdown)

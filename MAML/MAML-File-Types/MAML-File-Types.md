@@ -11,5 +11,6 @@ Select one of the topics below to learn more about a particular file type.
 * Companion File
 
 ## See Also
-### Other Resources
-[MAML](MAML)
+
+### Concepts
+[](MAML)

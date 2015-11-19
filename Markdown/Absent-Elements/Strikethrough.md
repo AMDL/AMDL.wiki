@@ -34,4 +34,4 @@ Any content enclosed in double tildes is interpreted as subscript within subscri
 ### Other Resources
 
 [Pandoc]: http://pandoc.org/README.html#strikeout "Pandoc's Markdown: Strikeout"
-[](Removed-Elements)
+[](Absent-Elements)

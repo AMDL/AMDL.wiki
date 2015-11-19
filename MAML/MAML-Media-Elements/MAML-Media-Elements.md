@@ -8,5 +8,6 @@ Select one of the topics below to learn more about a particular media element.
 * [](MAML-MediaLinkInline)
 
 ## See Also
-### Other Resources
+
+### Concepts
 [](MAML)

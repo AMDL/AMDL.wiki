@@ -14,16 +14,17 @@ the differences between AMDL and [PM].
 * Horizontal Rule
 * ...
 
-## AMDL Elements Not Present in PM
-* ?
+## AMDL Elements Absent from PM
+* N/A.
 
-## PM Elements Not Present in AMDL
+## PM Elements Absent from AMDL
 
-* [](Removed-Elements)
+* [](Absent-Elements)
 
 ## See Also
-### Other Resources
 
+### Concepts
 [](MAML)
 
+### Other Resources
 [PM]: http://pandoc.org/README.html "Pandoc's Markdown"

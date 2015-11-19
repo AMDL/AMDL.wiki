@@ -10,6 +10,5 @@ Select one of the topics below to learn more about a particular header style.
 * [](Setext-Headers)
 
 ## See Also
-### Other Resources
-
+### Concepts
 [](Markdown)

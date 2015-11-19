@@ -10,8 +10,9 @@ Select one of the topics below to learn more about a particular image element.
 * [](Inline-Image)
 
 ## See Also
-### Other Resources
 
+### Concepts
 [](Markdown)
 
+### Other Resources
 [Pandoc]: (http://pandoc.org/README.html#images) "Pandoc's Markdown: Images"

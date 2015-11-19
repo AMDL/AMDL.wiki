@@ -9,5 +9,6 @@ Select one of the topics below to learn more about a particular block element.
 * [](MAML-Summary)
 
 ## See Also
-### Other Resources
+
+### Concepts
 [](MAML)
