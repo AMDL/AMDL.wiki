@@ -5,6 +5,6 @@
 * [](Strikethrough)
 
 ## See Also
-### Other Resources
 
+### Concepts
 [](Markdown)

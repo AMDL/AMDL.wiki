@@ -1,16 +1,27 @@
 # Strikethrough
 
-~~Strikethrough, a.k.a strikeout, lets mark anything as deleted, including itself.~~
+## Status
+Strikethrough, a.k.a. strikeout, is absent from AMDL.
 
-Strikethrough is not part of AMDL for three reasons:
+## Motivation
 
-1. It is not part of standard Markdown.
+1. It is not standard Markdown.
 2. No MAML counterpart is known to exist.
 3. A trivial workaround exists, see [below](#Workaround).
 
 ## amdl2maml Support
 
-Present, just to make this more interesting.
+Any content enclosed in double tildes is interpreted as subscript within subscript.
+
+## Example
+
+```AMDL
+~~Any content enclosed in double tildes is interpreted as subscript within subscript.~~
+```
+
+## Example Output
+
+~~Any content enclosed in double tildes is interpreted as subscript within subscript.~~
 
 ## Workaround
 
