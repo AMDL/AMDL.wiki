@@ -4,7 +4,7 @@
 
 If it produces unexpected results when rendered on GitHub, it's broken, _but not the other way around_.
 
-### Example
+### Example:
 
 + [](Strikeout)
 
@@ -12,7 +12,7 @@ If it produces unexpected results when rendered on GitHub, it's broken, _but not
 
 If it works for [Pandoc](http://pandoc.org/README.html#pandocs-markdown), it'd probably be good enough for AMDL, _except where such syntax would conflict with Principle 1_.
 
-### Example
+### Example:
 
 + [](Definition-List)
 
@@ -20,7 +20,7 @@ If it works for [Pandoc](http://pandoc.org/README.html#pandocs-markdown), it'd p
 
 AMDL must protect its users from the perils of markup, _as long as such protection does not conflict with Principle 1 or Principle 2_.
 
-### Example
+### Example:
 
 + [](MAML-LegacyUnderline)
 
