@@ -1,14 +1,15 @@
-The topics in this section detail the syntax and the AMDL semantics of headers.
+The topics in this section detail the AMDL syntax and semantics of headers.
 
 # Headers
 
 ## Headers
 
-Select one of the topics below to learn more about a particular header style.
+AMDL defines two distinct types of headers:
 
 * [](ATX-Headers)
 * [](Setext-Headers)
 
 ## See Also
+
 ### Concepts
 [](Markdown)

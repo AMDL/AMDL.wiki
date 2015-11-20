@@ -1,4 +1,4 @@
-This topic details the syntax and the AMDL semantics of the ATX-style topic header.
+This topic details the AMDL syntax and semantics of ATX-style topic headers.
 
 # ATX-Style Topic Header
 
@@ -6,14 +6,28 @@ This topic details the syntax and the AMDL semantics of the ATX-style topic head
 
 An ATX-style topic header serves the following purposes:
 
-1. Assign the topic's title with the header's text.
-1. Signify the termination of the topic's summary, if present.
-1. Indicate whether a topic's outline should be generated.
-1. Optionally indicate the topic outline level.
+1. Specify the topic's title.
+1. Signify the termination of the topic's summary, if one is present.
+1. Optionally, assign values to the topic's attributes.
 
 ## Syntax
 
-A `#` sign and a line of text, optionally followed by a `#` sign.
+A line consisting of:
+
+1. optionally, up to three space characters, followed by
+2. a `#` character, followed by
+3. one or more space characters, followed by
+4. unformatted text, followed by,
+5. optionally, any number of space characters followed by any number of `#` characters, followed by,
+6. optionally, an attribute enclosure.
+
+The unformatted text must be XML-escaped, i.e.
+
+* all occurrences of `&lt;` must be replaced with `&amp;lt;`,
+* all occurrences of `&gt;` must be replaced with `&amp;gt;`, and
+* all occurrences of `&amp;` must be replaced with `&amp;amp;`.
+
+If a topic's title is unspecified, the topic's identifier will be used.
 
 ## Example
 
@@ -25,21 +39,77 @@ A `#` sign and a line of text, optionally followed by a `#` sign.
 
 This topic's header.
 
+## Attributes
+
+Topics can be assigned attributes through _attribute enclosures_ using the following syntax:
+
+```AMDL
+	{#identifier .class1 .class2 name1=value1 name2=value2 ...}
+```
+
+All attribute values containing spaces, braces (`{` and `}`), or backslashes (`\`) _must_ either
+
+1. be enclosed in matching `'` or `"` characters, or
+2. have all occurrences of these characters escaped, i.e. preceded by a `\` character.
+
+Topic headers define the following attributes:
+
+### `identifier`
+  - a globally unique string value used for resolving internal links to the topic.
+    If no value is specified, a unique identifier will be assigned based on the topic file name; detailed algorithm TBD.
+
+### `tocOrder`
+  - an integer value that will be used for determining the topic's placement in the Table of Contents.
+
+### `tocTitle`
+  - a string value that will be rendered as the link text in the link to the topic in the Table of Contents.
+  If no attribute value is specified, the topic title will be used.
+
+### `linkText`
+  - a string value that will be rendered as the link text in internal links to the topic.
+  If no attribute value is specified, the topic title will be used.
+
+### `autoOutline`
+  - a boolean value indicating whether an automatic topic outline should be generated.
+  If no attribute value is specified for a topic with an ATX-style header, a topic outline _should not_ be generated.
+  
+### `outlineDepth`
+  - an integer value indicating the maximum depth of the automatic topic outline, if one is generated.
+  If no attribute value is specified, a zero-depth outline _should_ be generated.
+
+### `outlineLead`
+  - a string value that will be used as the lead-in text rendered before the automatic outline, if one is generated.
+  If an empty string is specified, the lead-in text _should_ be omitted.
+  If no attribute value is specified, a default lead-in text _may_ be used.
+
+### `excludeSeeAlso`
+  - a boolean value indicating whether the top-level _See Also_ section will be excluded from the automatic topic outline, if both are generated.
+  If no attribute value is specified, the top-level _See Also_ section _should not_ be excluded, i.e. it _should_ be included.
+
+Class specifications _should_ be ignored, but _must_ be accepted as valid input.
+
 ## Notes
 
 ### Differences from PM
-AMDL does not permit inline formatting in headers.
+
+1. No inline formatting is permitted in topic headers.
+1. Class specifications are undefined.
 
 ## amdl2maml Support
 
-Completed, save for outline indication and topic title assignment.
+Partial, pending parser modification.
+1. Topic titles are only read from the content file.
+1. Outlines are suppressed for all ATX-style headers.
+1. Attributes are misinterpreted as part of the header text.
 
 ## See Also
-### Other Resources
 
+### Concepts
+[](ATX-Headers)
+
+### Other Resources
 [](MAML-Summary)
 [](Setext-Topic-Header)
 [](ATX-Section-Header)
-[](ATX-Headers)
 
-[Pandoc]: http://pandoc.org/README.html#atx-style-headers "Pandoc's Markdown: ATX-Style Headers"
+[PM]: http://pandoc.org/README.html#headers "Pandoc's Markdown: Headers"
