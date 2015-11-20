@@ -2,7 +2,7 @@
 
 ## PM Elements that are Absent from in AMDL
 
-* [](Strikethrough)
+* [](Strikeout)
 
 ## See Also
 

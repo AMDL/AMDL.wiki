@@ -1,7 +1,7 @@
-# Strikethrough
+# Strikeout
 
 ## Status
-Strikethrough, a.k.a. strikeout, is absent from AMDL.
+Strikeout, a.k.a. strikethrough, is absent from AMDL.
 
 ## Motivation
 
@@ -26,7 +26,7 @@ Any content enclosed in double tildes is interpreted as subscript within subscri
 ## Workaround
 
 ```HTML
-<s>Strikethrough</s>
+<s>Strikeout</s>
 ```
 
 ## See Also
