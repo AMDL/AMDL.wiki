@@ -6,8 +6,8 @@
 * [](Type-Link)
 * [](Field-Link)
 * [](Event-Link)
-* [](Method-Link)
 * [](Property-Link)
+* [](Method-Link)
 
 ## See Also
 
