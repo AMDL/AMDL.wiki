@@ -4,7 +4,7 @@
 ## Example
 
 ```AMDL
-	The most widely known chemical reaction is 
+    The most widely known chemical reaction is 
     2H~2~ + O~2~ -> 2H~2~O
 ```
 
@@ -16,7 +16,11 @@ The most widely known chemical reaction is
 
 ## amdl2maml Support
 
-Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
+Partial.
+
+### Limitations
+
+1. Inline spaces are accepted.
 
 ## See Also
 

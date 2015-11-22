@@ -5,17 +5,21 @@
 	
 ```AMDL
     Sure, I'd love to explain *E = mc^2^* to you.
-	Let's start by noting that both *m* (the mass) and *c* (the speed of light) are lowercase.
+    Let me start by noting that both *m* (the mass) and *c* (the speed of light) are lowercase.
 ```
 
 ## Example Output
 
 Sure, I'd love to explain *E = mc^2^* to you.
-Let's start by noting that both *m* (the mass) and *c* (the speed of light) are lowercase.
+Let me start by noting that both *m* (the mass) and *c* (the speed of light) are lowercase.
 
 ## amdl2maml Support
 
-Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
+Partial.
+
+### Limitations
+
+1. Inline spaces are accepted.
 
 ## See Also
 
