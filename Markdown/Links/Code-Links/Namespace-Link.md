@@ -1,0 +1,33 @@
+# Namespace Link
+
+## Examples
+
+```AMDL
+[N:Amdl.Maml.Converter]
+```
+
+```AMDL
+[AMDL To MAML Converter classes and enumerations](N:Amdl.Maml.Converter)
+```
+
+## Example Output
+
+[](N:Amdl.Maml.Converter)
+
+[AMDL To MAML Converter classes and enumerations](N:Amdl.Maml.Converter)
+
+## amdl2maml Support
+Partial, pending parser modification.
+
+### Limitations
+* Reference-style links are unsupported.
+
+### Current Workaround
+```AMDL
+[](N:Amdl.Maml.Converter)
+```
+
+## See Also
+
+### Concepts
+[](Code-Links)

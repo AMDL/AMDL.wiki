@@ -10,12 +10,10 @@ the differences between AMDL and [PM].
 * [](Headers)
 * [](Block-Elements)
 * [](Inline-Elements)
+* [](Links)
 * [](Images)
 * Horizontal Rule
 * ...
-
-## AMDL Elements Absent from PM
-* N/A.
 
 ## PM Elements Absent from AMDL
 
