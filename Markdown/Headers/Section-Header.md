@@ -1,42 +1,72 @@
-This topic details the AMDL syntax and semantics of ATX-style section headers.
+This topic details the AMDL syntax and semantics of section headers.
 
-# ATX-Style Section Header
+Section Header
+==============
 
 ## Function
 
-An ATX-style section header serves the following purposes:
+Section headers serve the following purposes:
 
 1. Specify the section's title.
-1. Terminate the topic's introduction, if one is present.
+1. Terminate the topic's introduction, if present.
 1. Start a new section.
 1. Optionally, assign values to the section's attributes.
 
 ## Syntax
 
-A line consisting of:
+Two header syntaxes are accepted:
 
-1. optionally, up to three space characters, followed by
-2. two to six `#` characters, followed by
-3. one or more space characters, followed by
-4. text, followed by,
-5. optionally, any number of space characters followed by any number of `#` characters, followed by,
-6. optionally, an attribute enclosure.
+### 1. Setext-Style Section Header:
 
-The text must be XML-escaped, i.e.
+- A line consisting of:
+
+   1. zero to three space characters, followed by
+   2. text, followed by,
+   3. optionally, an attribute enclosure,
+   
+- followed by a line consisting of:
+
+   1. zero to three space characters, followed by,
+   2. one or more `-` characters, followed by,
+   3. optionally, any number of space characters.
+
+### 2. ATX-Style Section Header:
+
+- A line consisting of:
+
+   1. optionally, up to three space characters, followed by
+   2. two to six `#` characters, followed by
+   3. one or more space characters, followed by
+   4. text, followed by,
+   5. optionally, any number of space characters followed by any number of `#` characters, followed by,
+   6. optionally, an attribute enclosure.
+
+In both syntaxes the text must be XML-escaped, i.e.
 
 * all occurrences of `&lt;` must be replaced with `&amp;lt;`,
 * all occurrences of `&gt;` must be replaced with `&amp;gt;`, and
 * all occurrences of `&amp;` must be replaced with `&amp;amp;`.
 
-## Example
+Examples
+--------
+
+### 1. Setext-style section header:
 
 ```AMDL
-## Example
+Examples
+--------
+```
+
+### 2. ATX-style section header:
+
+```AMDL
+## Syntax
 ```
 
 ## Example Output
 
-The preceding section's header.
+1. The [Examples](#Examples) section.
+2. The [Syntax](#Syntax) section.
 
 ## Attributes
 
@@ -59,7 +89,8 @@ Section headers define the following attributes:
 
 ### `autoOutline`
   - a boolean value indicating whether an automatic section outline should be generated.
-  If no attribute value is specified for a section with an ATX-style header, a section outline _should not_ be generated.
+    If no attribute value is specified, a section outline _should_ be generated for a section with an Setex-style header,
+    and _should not_ be generated for a section with an ATX-style header.
   
 ### `outlineDepth`
   - an integer value indicating the maximum depth of the automatic section outline, if one is generated.
@@ -76,26 +107,25 @@ Section headers define the following attributes:
 
 Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 
-## Notes
+## Differences from PM
 
-### Differences from PM
-
-1. Class specifications are undefined.
+1. Class specifications are ignored.
 
 ## amdl2maml Support
 
 Partial, pending parser modification.
-1. Outlines are suppressed for all ATX-style headers.
+
+### Limitations
+
 1. Attributes are unsupported.
 
 ## See Also
 
 ### Concepts
-[](ATX-Headers)
+[](Headers)
 
 ### Other Resources
 [](MAML-Introduction)
-[](Setext-Section-Header)
-[](ATX-Topic-Header)
+[](Topic-Header)
 
 [PM]: http://pandoc.org/README.html#headers "Pandoc's Markdown: Headers"

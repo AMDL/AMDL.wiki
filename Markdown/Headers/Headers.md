@@ -4,10 +4,10 @@ The topics in this section detail the AMDL syntax and semantics of headers.
 
 ## Headers
 
-AMDL defines two distinct types of headers:
+AMDL defines two types of headers:
 
-* [](ATX-Headers)
-* [](Setext-Headers)
+* [](Topic-Header)
+* [](Section-Header)
 
 ## See Also
 

@@ -1,29 +1,46 @@
-This topic details the AMDL syntax and semantics of Setext-style topic headers.
+This topic details the AMDL syntax and semantics of topic headers.
 
-Setext-Style Topic Header
-=========================
+Topic Header
+============
 
 ## Function
 
-A Setext-style topic header serves the following purposes:
+Topic headers serve the following purposes:
 
 1. Specify the topic's title.
-1. Terminate the topic's summary, if one is present.
+1. Terminate the topic's summary, if present.
 1. Optionally, assign values to the topic's attributes.
 
 ## Syntax
 
-1. A line consisting of:
+Two header syntaxes are accepted:
+
+### 1. Setext-Style Topic Header:
+
+- A line consisting of:
+
    1. zero to three space characters, followed by
    2. unformatted text, followed by,
-   3. optionally, an attribute enclosure, followed by
+   3. optionally, an attribute enclosure,
+   
+- followed by a line consisting of:
 
-2. a line consisting of:
    1. zero to three space characters, followed by,
-   2. at least three `=` character, followed by,
-   3. optionally, any character sequence.
+   2. one or more `=` characters, followed by,
+   3. optionally, any number of space characters.
 
-The unformatted text must be XML-escaped, i.e.
+### 2. ATX-Style Topic Header:
+
+- A line consisting of:
+
+   1. optionally, up to three space characters, followed by
+   2. a `#` character, followed by
+   3. one or more space characters, followed by
+   4. unformatted text, followed by,
+   5. optionally, any number of space characters followed by any number of `#` characters, followed by,
+   6. optionally, an attribute enclosure.
+
+In both syntaxes the text must be XML-escaped, i.e.
 
 * all occurrences of `&lt;` must be replaced with `&amp;lt;`,
 * all occurrences of `&gt;` must be replaced with `&amp;gt;`, and
@@ -31,16 +48,25 @@ The unformatted text must be XML-escaped, i.e.
 
 If a topic's title is unspecified, the topic's identifier will be used.
 
-## Example
+## Examples
+
+### 1. Setext-style topic header:
 
 ```AMDL
-Setext-Style Topic Header
-=========================
+Topic Header
+============
+```
+
+### 2. ATX-style topic header:
+
+```AMDL
+# Headers
 ```
 
 ## Example Output
 
-This topic's header.
+1. This topic's header.
+2. The header of the [](Headers) topic.
 
 ## Attributes
 
@@ -66,54 +92,53 @@ Topic headers define the following attributes:
 
 ### `tocTitle`
   - a string value that will be rendered as the link text in the link to the topic in the Table of Contents.
-  If no attribute value is specified, the topic title will be used.
+    If no attribute value is specified, the topic title will be used.
 
 ### `linkText`
   - a string value that will be rendered as the link text in internal links to the topic.
-  If no attribute value is specified, the topic title will be used.
+    If no attribute value is specified, the topic title will be used.
 
 ### `autoOutline`
   - a boolean value indicating whether an automatic topic outline should be generated.
-  If no attribute value is specified for a topic with a Setext-style header, a topic outline _should_ be generated.
+    If no attribute value is specified, a topic outline _should_ be generated for a topic with a Setext-style header,
+	and _should not_ be generated for a section with an ATX-style header.
   
 ### `outlineDepth`
   - an integer value indicating the maximum depth of the automatic topic outline, if one is generated.
-  If no attribute value is specified, a zero-depth outline _should_ be generated.
+    If no attribute value is specified, a zero-depth outline _should_ be generated.
 
 ### `outlineLead`
   - a string value that will be used as the lead-in text rendered before the automatic outline, if one is generated.
-  If an empty string is specified, the lead-in text _should_ be omitted.
-  If no attribute value is specified, a default lead-in text _may_ be used.
+    If an empty string is specified, the lead-in text _should_ be omitted.
+    If no attribute value is specified, a default lead-in text _may_ be used.
 
 ### `excludeSeeAlso`
   - a boolean value indicating whether the top-level _See Also_ section will be excluded from the automatic topic outline, if both are generated.
-  If no attribute value is specified, the top-level _See Also_ section _should not_ be excluded, i.e. it _should_ be included.
+    If no attribute value is specified, the top-level _See Also_ section _should not_ be excluded, i.e. it _should_ be included.
 
 Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 
-## Notes
-
-### Differences from PM
+## Differences from PM
 
 1. No inline formatting is permitted in topic headers.
-1. Class specifications are undefined.
+1. Class specifications are ignored.
 
-amdl2maml Support
------------------
+## amdl2maml Support
 
 Partial, pending parser modification.
+
+### Limitations
+
 1. Topic titles are only read from the content file.
-1. Outlines are generated for all Setext-style headers.
 1. Attributes are unsupported.
 
 ## See Also
 
 ### Concepts
-[](Setext-Headers)
+[](Headers)
 
 ### Other Resources
 [](MAML-Summary)
-[](ATX-Topic-Header)
-[](Setext-Section-Header)
+[](Section-Header)
 
 [PM]: http://pandoc.org/README.html#headers "Pandoc's Markdown: Headers"

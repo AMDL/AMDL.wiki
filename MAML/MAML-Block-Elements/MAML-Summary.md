@@ -10,6 +10,5 @@ Completed.
 
 ## See Also
 ### Other Resources
-[](ATX-Topic-Header)
-[](Setext-Topic-Header)
+[](Topic-Header)
 [](MAML-Block-Elements)

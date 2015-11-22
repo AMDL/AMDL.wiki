@@ -34,7 +34,7 @@ The following topic types are currently supported:
 The following entities are currently partially or fully supported:
 
 1. Sections and subsections, including _See Also_.
-1. Topic and section outlines from [](Setext-Headers).
+1. Topic and section outlines from Setext-style headers.
 1. Topic summaries and introductions.
 1. Paragraphs, quotes and soft and hard line breaks.
 1. Ordered, bulleted and unbulleted lists.
