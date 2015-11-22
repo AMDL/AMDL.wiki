@@ -4,7 +4,7 @@ This topic describes the MAML to AMDL Converter, a.k.a. ``maml2amdl``.
 
 ## Goal
 
-Create a tool that would allow existing documentation projects to migrate to AMDL.
+Provide a means of migrating existing documentation projects to AMDL.
 
 ## Progress
 

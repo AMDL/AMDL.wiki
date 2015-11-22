@@ -1,4 +1,5 @@
-# AMDL
+AMDL
+====
 
 ## Goal
 
@@ -22,34 +23,11 @@ Detailed [here](Design-Principles).
 * Have SHFB drop support for the MAML BuildAssembler
 * Watch MAML die and piss on its grave
 
-## Which Sandcastle?
+## Thanks
 
-[SHFB], a.k.a SHFB.
+* Kārlis Gaņģis for [CommonMark.NET](https://github.com/Knagis/CommonMark.NET) and for his great help and patience, and
+* Kevin Montrose for his help and patience
 
-## Which Markdown?
-
-[Pandoc], a.k.a. PM, with [extensions, restrictions, and interpretations](Markdown).
-
-## Why AMDL?
-
-AMDL is acronym for Assistance Markdown Language. It's the bastard child of MAML and MD.
-
-<dl>
-  <dt>Why not MAMDL?</dt>
-  <dd>It isn't created by Microsoft.</dd>
-  <dt>Why not AML?</dt>
-  <dd>That's the MAML file extension.</dd>
-  <dt>Why not AMD?</dt>
-  <dd>That one's taken as well.</dd>
-  <dt>Isn't AMDL also taken?</dt>
-  <dd>Advanced Micronic Devices Ltd. are hardly competition.</dd>
-  <dt>Wasn't it something I studied in college?</dt>
-  <dd>Nope, you'd need L<sub>A</sub>T<sub>E</sub>X for <a href="https://en.wikipedia.org/wiki/Amdahl%27s_law" target="_blank">that</a>.</dd>
-</dl>
-
-**Note:** The preceding section is embedded HTML. It should be changed to a [](Definition-List).
-
-**Note:** This and the preceding note should be changed to alerts.
-
-[SHFB]: http://github.com/EWSoftware/SHFB "Sandcastle Help File Builder"
-[Pandoc]: http://pandoc.org/README.html "Pandoc's Markdown"
+## See Also
+### Tasks
+[](HowTo)

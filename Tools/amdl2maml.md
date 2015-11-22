@@ -4,38 +4,69 @@ This topic describes the AMDL to MAML Converter, a.k.a. ``amdl2maml``.
 
 ## Goal
 
-Create a shim to feed AMDL conceptual topics into existing tools (i.e., SHFB).
+Provide a means of feeding AMDL topics into existing tools (i.e., SHFB).
 
 ## About
 
 This site is built *(semi-automatically)* from AMDL.
 
-``amdl2maml`` uses a [fork](https://github.com/AMDL/CommonMark.NET) of [CommonMark.NET](https://github.com/Knagis/CommonMark.NET).
+### Dependencies
+
+A build requires the following:
+
+1. A [forked CommonMark.NET](https://github.com/AMDL/CommonMark.NET).
+1. A [forked PCLStorage](https://github.com/AMDL/PCLStorage).
 
 ## Status
 
-At the moment ``amdl2maml`` supports the following AMDL syntax elements:
+### Topic Types
 
-1. Sections and subsections from both [ATX-style](ATX-Headers) and [Setext-style](Setext-Headers) headers.
+The following topic types are currently supported:
+
+1. Empty topic.
+1. General topic.
+1. Glossary topic.
+1. How-To topic.
+1. Orientation topic.
+
+### Entities
+
+The following entities are currently partially or fully supported:
+
+1. Sections and subsections, including _See Also_.
 1. Topic and section outlines from [](Setext-Headers).
 1. Topic summaries and introductions.
-1. Fenced, indented and inline code.
+1. Paragraphs, quotes and soft and hard line breaks.
 1. Ordered, bulleted and unbulleted lists.
-1. Paragraphs, soft line breaks and quotes.
+1. Fenced, indented and inline code.
 1. Inline conceptual, internal and external links.
-1. _See Also_ sections from references and crafted sections.
-1. [](Emphasis) and [](Strong-Emphasis).
-1. [](Subscript) and [](Superscript).
 1. [Block](Block-Image) and [inline](Inline-Image) images.
 1. Block and inline HTML.
+1. [](Emphasis) and [](Strong-Emphasis).
+1. [](Subscript) and [](Superscript).
 
-The following is an **incomplete** list of missing elements:
+The following is an **incomplete** list of missing entities:
 
 1. Reference link.
 1. Table.
 1. [](Definition-List).
 
 Ideally, ``amdl2maml`` should be able to produce an SHFB project without human intervention. Right now it can only read/write the content layout XML.
+
+## Notice
+
+   Copyright © Dmitry Shechtman 2015
+
+   Licensed under the Apache License, Version 2.0 (the "License").
+   You may obtain a copy of the License at
+
+   <http://www.apache.org/licenses/LICENSE-2.0>
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
 
 ## See Also
 
@@ -46,3 +77,4 @@ Ideally, ``amdl2maml`` should be able to produce an SHFB project without human i
 [](maml2amdl)
 [amdl2maml on GitHub](https://github.com/AMDL/amdl2maml)
 [AMDL fork of CommonMark.NET](https://github.com/AMDL/CommonMark.NET)
+[AMDL fork of PCLStorage](https://github.com/AMDL/PCLStorage)
