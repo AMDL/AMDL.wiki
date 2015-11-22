@@ -1,12 +1,28 @@
-# Definition List
+This topic details the AMDL syntax and semantics of definition lists.
+
+Definition List
+===============
+
+## Function
+
+Definition lists are used for listing terms along with their definitions.
 
 ## Syntax
 
-> Each term must fit on one line, which may optionally be followed by a blank line, and must be followed by one or more definitions.
-> A definition begins with a colon or tilde, which may be indented one or two spaces.
-> 
-> A term may have multiple definitions, and each definition may consist of one or more block elements (paragraph, code block, list, etc.), each indented four spaces or one tab stop.
-> The body of the definition (including the first line, aside from the colon or tilde) should be indented four spaces. [...]
+A definition list consists of a sequence of _definition list items_.
+A _definition list item_ consists of
+
+   1. a line of text, followed by
+
+   2. one or more _definitions_. A _definition_ consists of
+
+      1. optionally, a blank line, followed by,
+      2. optionally, up to three space characters, followed by
+      3. a colon, followed by
+      4. four space characters or one tab stop, followed by
+      5. any inline elements.
+
+Lazy continuation TBD.
 
 ## Example
 
@@ -17,12 +33,22 @@ Term
 
 ## Example Output
 
-Term
-:	Definition
+<dl><dt>Term</dt><dd>Definition</dd></dl>
+
+## Differences from PM
+
+N/A.
 
 ## amdl2maml Support
 
-Far away. Pending signifact parser modification.
+Absent, pending parser modification.
+
+### Current Workaround:
+
+```AMDL
+### Term
+- Definition
+```
 
 ## See Also
 
@@ -30,4 +56,4 @@ Far away. Pending signifact parser modification.
 [](MAML-DefinitionTable)
 [](Block-Elements)
 
-[Pandoc]: http://pandoc.org/README.html#definition-lists "Pandoc's Markdown: Definition Lists"
+[PM]: http://pandoc.org/README.html#definition-lists "Pandoc's Markdown: Definition Lists"
