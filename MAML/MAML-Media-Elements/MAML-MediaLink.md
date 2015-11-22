@@ -1,8 +1,8 @@
 # &lt;mediaLink&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[](Block-Image)
+The `&lt;mediaLink&gt;` element is mapped to the Block Image entity, see [](Image).
 
 ## Example
 
@@ -21,5 +21,5 @@ Completed, save for alt text.
 
 ## See Also
 ### Other Resources
-[](Block-Image)
+[](Image)
 [](MAML-Media-Elements)

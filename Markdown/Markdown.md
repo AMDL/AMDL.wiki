@@ -11,7 +11,7 @@ the differences between AMDL and [PM].
 * [](Block-Elements)
 * [](Inline-Elements)
 * [](Links)
-* [](Images)
+* [](Image)
 * Horizontal Rule
 * ...
 

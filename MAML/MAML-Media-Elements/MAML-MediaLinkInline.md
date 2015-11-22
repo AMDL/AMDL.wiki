@@ -1,8 +1,8 @@
 # &lt;mediaLinkInline&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[](Inline-Image)
+The `&lt;mediaLinkInline&gt;` element is mapped to the Inline Image entity, see [](Image).
 
 ## Example
 
@@ -18,5 +18,5 @@ Completed, save for alt text.
 
 ## See Also
 ### Other Resources
-[](Inline-Image)
+[](Image)
 [](MAML-Media-Elements)

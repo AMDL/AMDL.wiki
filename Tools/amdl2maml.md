@@ -40,7 +40,7 @@ The following entities are currently partially or fully supported:
 1. Ordered, bulleted and unbulleted lists.
 1. Fenced, indented and inline code.
 1. Inline conceptual, internal and external links.
-1. [Block](Block-Image) and [inline](Inline-Image) images.
+1. Block and inline [images](Image).
 1. Block and inline HTML.
 1. [](Emphasis) and [](Strong-Emphasis).
 1. [](Subscript) and [](Superscript).
