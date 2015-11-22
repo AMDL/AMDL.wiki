@@ -1,6 +1,5 @@
 # Subscript
 
-
 ## Example
 
 ```AMDL
@@ -12,7 +11,6 @@
 
 The most widely known chemical reaction is 
 2H~2~ + O~2~ -> 2H~2~O
-
 
 ## amdl2maml Support
 
