@@ -4,12 +4,16 @@
 
 A link immediately preceded by a `!` character.
 
-## Example
+## Examples
 
 ```AMDL
 This is an inline image:
 ![](Castle.png "Pirate Sandcastle")
+```
 
+```AMDL
+![](Castle.png "Pirate Sandcastle")
+is also an inline image.
 ```
 
 ## Example Output
@@ -17,9 +21,18 @@ This is an inline image:
 This is an inline image:
 ![](Castle.png "Pirate Sandcastle")
 
+![](Castle.png "Pirate Sandcastle")
+is also an inline image.
+
 ## amdl2maml Support
 
-Completed, save for alt text.
+Limited.
+
+### Limitations
+1. Alt text is discarded.
+
+### Current Workaround
+Edit the image's Properties in the SHFB project.
 
 ## See Also
 ### Other Resources
