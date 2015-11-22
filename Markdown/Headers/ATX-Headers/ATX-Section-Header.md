@@ -86,7 +86,7 @@ Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 
 Partial, pending parser modification.
 1. Outlines are suppressed for all ATX-style headers.
-1. Attributes are misinterpreted as part of the header text.
+1. Attributes are unsupported.
 
 ## See Also
 

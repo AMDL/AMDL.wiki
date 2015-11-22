@@ -104,7 +104,7 @@ amdl2maml Support
 Partial, pending parser modification.
 1. Topic titles are only read from the content file.
 1. Outlines are generated for all Setext-style headers.
-1. Attributes are misinterpreted as part of the header text.
+1. Attributes are unsupported.
 
 ## See Also
 
