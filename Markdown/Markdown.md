@@ -2,7 +2,7 @@
 
 The topics in this section detail the AMDL syntax and semantics of its Markdown elements.
 
-**Note:** In all cases where a contents of a Syntax section contradict any contents of [CommonMark],
+**Note:** In all cases where the contents of a Syntax section contradict any contents of [CommonMark],
 the latter shall take precedence, unless explicitly noted otherwise.
 
 ## Elements Shared by AMDL and PM
