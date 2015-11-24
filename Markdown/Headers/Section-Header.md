@@ -16,7 +16,7 @@ Section headers serve the following purposes:
 
 Two header syntaxes are accepted:
 
-### 1. Setext-Style Section Header:
+### 1. setext-Style Section Header:
 
 - A line consisting of:
 
@@ -43,14 +43,14 @@ Two header syntaxes are accepted:
 
 In both syntaxes the text must be XML-escaped, i.e.
 
-* all occurrences of `&lt;` must be replaced with `&amp;lt;`,
-* all occurrences of `&gt;` must be replaced with `&amp;gt;`, and
-* all occurrences of `&amp;` must be replaced with `&amp;amp;`.
+* all occurrences of `<` must be replaced with `&lt;`,
+* all occurrences of `>` must be replaced with `&gt;`, and
+* all occurrences of `&` must be replaced with `&amp;`.
 
 Examples
 --------
 
-### 1. Setext-style section header:
+### 1. setext-style section header:
 
 ```AMDL
 Examples
@@ -84,12 +84,12 @@ All attribute values containing spaces, braces (`{` and `}`), or backslashes (`\
 Section headers define the following attributes:
 
 ### `identifier`
-  - a string value used for resolving internal links to the section.
+  - a string value used for resolving local links to the section.
     If no value is specified, a unique identifier will be assigned based on the header text; detailed algorithm TBD.
 
 ### `autoOutline`
   - a boolean value indicating whether an automatic section outline should be generated.
-    If no attribute value is specified, a section outline _should_ be generated for a section with an Setex-style header,
+    If no attribute value is specified, a section outline _should_ be generated for a section with an setex-style header,
     and _should not_ be generated for a section with an ATX-style header.
   
 ### `outlineDepth`
@@ -101,9 +101,10 @@ Section headers define the following attributes:
   If an empty string is specified, the lead-in text _should_ be omitted.
   If no attribute value is specified, a default lead-in text _may_ be used.
 
-### `excludeSeeAlso`
+### `noSeeAlso`
   - a boolean value indicating whether the _See Also_ sub-section will be excluded from the automatic section outline, if both are generated.
-  If no attribute value is specified, the _See Also_ sub-section _should not_ be excluded, i.e. it _should_ be included.
+    If no attribute value is specified, the _See Also_ sub-section _should_ be excluded if it has an ATX-style header,
+    and _shoud not_ be excluded if it has a setext-style header.
 
 Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 

@@ -15,7 +15,7 @@ Topic headers serve the following purposes:
 
 Two header syntaxes are accepted:
 
-### 1. Setext-Style Topic Header:
+### 1. setext-Style Topic Header:
 
 - A line consisting of:
 
@@ -42,15 +42,15 @@ Two header syntaxes are accepted:
 
 In both syntaxes the text must be XML-escaped, i.e.
 
-* all occurrences of `&lt;` must be replaced with `&amp;lt;`,
-* all occurrences of `&gt;` must be replaced with `&amp;gt;`, and
-* all occurrences of `&amp;` must be replaced with `&amp;amp;`.
+* all occurrences of `<` must be replaced with `&lt;`,
+* all occurrences of `>` must be replaced with `&gt;`, and
+* all occurrences of `&` must be replaced with `&amp;`.
 
 If a topic's title is unspecified, the topic's identifier will be used.
 
 ## Examples
 
-### 1. Setext-style topic header:
+### 1. setext-style topic header:
 
 ```AMDL
 Topic Header
@@ -100,7 +100,7 @@ Topic headers define the following attributes:
 
 ### `autoOutline`
   - a boolean value indicating whether an automatic topic outline should be generated.
-    If no attribute value is specified, a topic outline _should_ be generated for a topic with a Setext-style header,
+    If no attribute value is specified, a topic outline _should_ be generated for a topic with a setext-style header,
 	and _should not_ be generated for a section with an ATX-style header.
   
 ### `outlineDepth`
@@ -112,9 +112,10 @@ Topic headers define the following attributes:
     If an empty string is specified, the lead-in text _should_ be omitted.
     If no attribute value is specified, a default lead-in text _may_ be used.
 
-### `excludeSeeAlso`
+### `noSeeAlso`
   - a boolean value indicating whether the top-level _See Also_ section will be excluded from the automatic topic outline, if both are generated.
-    If no attribute value is specified, the top-level _See Also_ section _should not_ be excluded, i.e. it _should_ be included.
+    If no attribute value is specified, the top-level _See Also_ section _should_ be excluded if it has an ATX-style header,
+    and _shoud not_ be excluded if it has a setext-style header.
 
 Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 
