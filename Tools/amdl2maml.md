@@ -23,23 +23,24 @@ A build requires the following:
 
 The following topic types are currently supported:
 
-1. Empty topic.
-1. General topic.
-1. Glossary topic.
-1. How-To topic.
-1. Orientation topic.
+1. [](Empty-Topic)
+1. [](General-Topic)
+1. [](Glossary-Topic)
+1. [](How-To-Topic)
+1. [](Orientation-Topic)
 
 ### Entities
 
 The following entities are currently partially or fully supported:
 
 1. Sections and subsections, including _See Also_.
-1. Topic and section outlines from Setext-style headers.
+1. Topic and section outlines from setext-style headers.
 1. Topic summaries and introductions.
 1. Paragraphs, quotes and soft and hard line breaks.
 1. Ordered, bulleted and unbulleted lists.
 1. Fenced, indented and inline code.
-1. Inline conceptual, internal and external links.
+1. Inline internal, local and code links.
+1. Inline URI and email links.
 1. Block and inline [images](Image).
 1. Block and inline HTML.
 1. [](Emphasis) and [](Strong-Emphasis).
@@ -47,7 +48,6 @@ The following entities are currently partially or fully supported:
 
 The following is an **incomplete** list of missing entities:
 
-1. Reference link.
 1. Table.
 1. [](Definition-List).
 
