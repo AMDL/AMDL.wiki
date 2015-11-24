@@ -1,9 +1,9 @@
 # Markdown
 
-The topics in this section will detail
-the syntax of common Markdown elements,
-their AMDL semantics, and
-the differences between AMDL and [PM].
+The topics in this section detail the AMDL syntax and semantics of its Markdown elements.
+
+**Note:** In all cases where a contents of a Syntax section contradict any contents of [CommonMark],
+the latter shall take precedence, unless explicitly noted otherwise.
 
 ## Elements Shared by AMDL and PM
 
@@ -25,4 +25,4 @@ the differences between AMDL and [PM].
 [](MAML)
 
 ### Other Resources
-[PM]: http://pandoc.org/README.html "Pandoc's Markdown"
+[CommonMark]: http://spec.commonmark.org/0.22/ "The CommonMark Specification, Revision 0.22"
