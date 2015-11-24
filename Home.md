@@ -3,7 +3,11 @@ AMDL
 
 ## Goal
 
-Combine the power of Sandcastle with the elegance of Markdown.
+Combine the power of Sandcastle with the humanity of Markdown and YAML.
+
+## Status
+
+In active development as of November 23 2015.
 
 ## Design Principles
 
