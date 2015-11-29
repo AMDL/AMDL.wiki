@@ -2,7 +2,7 @@ The sections in this topics detail the various AMDL-related procedures.
 
 # How To
 
-The bulk of AMDL development currently happens in two venues, namely
+The bulk of AMDL development currently proceeds in two veins, namely
 
 1) the [](amdl2maml), a.k.a. `amdl2maml` and
 2) this documentation.
