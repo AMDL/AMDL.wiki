@@ -1,8 +1,8 @@
-# <superscript>
+# &lt;superscript&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[Superscript](Superscript)
+The `<superscript>` element directly maps to [Superscript](Superscript).
 
 ## Example
 
@@ -12,11 +12,13 @@
 	
 ## amdl2maml Support
 
-Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
+Partial.
+
+### Limitations
+
+1. Inline spaces don't break superscript.
 
 ## See Also
 ### Other Resources
 [Superscript](Superscript)
 [](MAML-Inline-Elements)
-
-[Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc's Markdown: Superscripts and Subscripts"

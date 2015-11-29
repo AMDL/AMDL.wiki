@@ -1,4 +1,4 @@
-This topic details the AMDL syntax and semantics of section headers.
+This topic details the AMDL syntax and semantics of [section headers](@section-headers).
 
 Section Header
 ==============

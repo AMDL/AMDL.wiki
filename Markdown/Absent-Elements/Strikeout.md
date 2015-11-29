@@ -1,13 +1,16 @@
+This topic details the AMDL syntax of [strikeout](@strikeout).
+
 # Strikeout
 
-## Status
-Strikeout, a.k.a. strikethrough, is absent from AMDL.
+## Syntax
 
-## Motivation
+N/A.
+
+### Motivation
 
 1. It is not standard Markdown.
 2. No MAML counterpart is known to exist.
-3. A trivial workaround exists, see [below](#Workaround).
+3. A trivial workaround exists, see [Workaround](#Workaround).
 
 ## amdl2maml Support
 
@@ -26,7 +29,7 @@ Any content enclosed in double tildes is interpreted as subscript within subscri
 ## Workaround
 
 ```HTML
-<s>Strikeout</s>
+This element will be <s>deleted</s>
 ```
 
 ## See Also

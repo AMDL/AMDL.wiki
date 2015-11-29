@@ -1,4 +1,4 @@
-This topic details the AMDL syntax and semantics of topic headers.
+This topic details the AMDL syntax and semantics of [topic headers](@topic-headers).
 
 Topic Header
 ============

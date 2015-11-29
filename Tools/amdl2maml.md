@@ -43,7 +43,8 @@ The following entities are currently partially or fully supported:
 1. Inline URI and email links.
 1. Block and inline [images](Image).
 1. [](New-Term).
-1. [](Emphasis) and [](Strong-Emphasis).
+1. Ordinary [weak](Ordinary-Weak-Emphasis) and [strong](Ordinary-Strong-Emphasis) emphases.
+1. Special [weak](Special-Weak-Emphasis) and [strong](Special-Strong-Emphasis) emphases.
 1. [](Subscript) and [](Superscript).
 1. Block and inline HTML.
 

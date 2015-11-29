@@ -1,4 +1,15 @@
-# Subscript
+This topic details the AMDL syntax and semantics of [subscript](@subscript).
+
+Subscript
+=========
+
+## Function
+
+TBD. <!-- TODO -->
+
+## Syntax
+
+TBD. <!-- TODO -->
 
 ## Example
 
@@ -11,6 +22,10 @@
 
 The most widely known chemical reaction is 
 2H~2~ + O~2~ -> 2H~2~O
+
+## Differences from PM
+
+N/A.
 
 ## amdl2maml Support
 

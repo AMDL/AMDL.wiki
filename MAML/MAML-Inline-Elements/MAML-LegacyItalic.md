@@ -1,13 +1,13 @@
 # &lt;legacyItalic&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[](Emphasis)
+The `<legacyItalic>` element maps to [](Ordinary-Weak-Emphasis).
 
 ## Examples
 
 ```AMDL
-This text is *emphasized*.
+This is an *ordinary weak emphasis*.
 ```
 
 ```AMDL
@@ -20,11 +20,9 @@ This * doesn't *.
 
 ## amdl2maml Support
 
-Completed.
+Complete.
 
 ## See Also
 
 ### Other Resources
-[](Emphasis)
-[](MAML-LegacyBold)
 [](MAML-Inline-Elements)

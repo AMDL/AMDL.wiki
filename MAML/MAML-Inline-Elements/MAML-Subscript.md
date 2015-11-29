@@ -1,8 +1,8 @@
-# <subscript>
+# &lt;subscript&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[Subscript](Subscript)
+The `<subscript>` element directly maps to [Subscript](Subscript).
 
 ## Example
 
@@ -13,11 +13,13 @@
 	
 ## amdl2maml Support
 
-Partial (needs space checks for [Pandoc](http://pandoc.org/README.html#superscripts-and-subscripts) compatibility).
+Partial.
+
+### Limitations
+
+1. Inline spaces don't break subscript.
 
 ## See Also
 ### Other Resources
 [Subscript](Subscript)
 [](MAML-Inline-Elements)
-
-[Pandoc]: http://pandoc.org/README.html#superscripts-and-subscripts "Pandoc's Markdown: Superscripts and Subscripts"

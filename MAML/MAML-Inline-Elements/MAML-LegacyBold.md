@@ -1,13 +1,13 @@
 # &lt;legacyBold&gt;
 
-## AMDL Counterpart
+## AMDL Mapping
 
-[](Strong-Emphasis)
+The `<legacyBold>` element maps to [](Ordinary-Strong-Emphasis).
 
 ## Examples
 
 ```AMDL
-This is a **strong emphasis**.
+This is an **ordinary strong emphasis**.
 ```
 
 ```AMDL
@@ -20,11 +20,9 @@ This ** doesn't **.
 
 ## amdl2maml Support
 
-Completed.
+Complete.
 
 ## See Also
 
 ### Other Resources
-[](Strong-Emphasis)
-[](MAML-LegacyItalic)
 [](MAML-Inline-Elements)

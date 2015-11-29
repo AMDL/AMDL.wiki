@@ -1,3 +1,5 @@
+This topic details the AMDL syntax and semantics of [images](@images).
+
 Image
 =====
 

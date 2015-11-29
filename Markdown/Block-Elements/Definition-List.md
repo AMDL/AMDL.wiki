@@ -1,11 +1,11 @@
-This topic details the AMDL syntax and semantics of definition lists.
+This topic details the AMDL syntax and semantics of [definition list](@definition-list)s.
 
 Definition List
 ===============
 
 ## Function
 
-Definition lists are used for listing terms along with their definitions.
+List terms along with their definitions.
 
 ## Syntax
 

@@ -2,7 +2,7 @@
 
 ## AMDL Mapping
 
-The `&lt;mediaLink&gt;` element is mapped to the Block Image entity, see [](Image).
+The `<mediaLink>` element maps to _Block Image_, see [](Image).
 
 ## Example
 
@@ -17,7 +17,14 @@ This is a block image:
 The `placement` and `lead` attributes are unmapped.
 
 ## amdl2maml Support
-Completed, save for alt text.
+
+Limited.
+
+### Limitations
+1. Alt text is discarded.
+
+### Current Workaround
+Manually edit the image properties in the SHFB project.
 
 ## See Also
 ### Other Resources

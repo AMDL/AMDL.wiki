@@ -1,8 +1,8 @@
 # Markdown
 
-The topics in this section detail the AMDL syntax and semantics of its Markdown elements.
+The topics in this section detail the AMDL syntax and semantics of its [Markdown elements](@markdown).
 
-**Note:** In all occurrences of Syntax section contents contradicting any part of [CommonMark]
+**Note:** In all occurrences of _Syntax_ section contents contradicting any part of [CommonMark]
 the latter shall take precedence, unless explicitly noted otherwise.
 
 ## Elements Shared by AMDL and PM
@@ -15,9 +15,14 @@ the latter shall take precedence, unless explicitly noted otherwise.
 * Horizontal Rule
 * ...
 
-## PM Elements Absent from AMDL
+## AMDL Elements Added on Top of PM
 
-* [](Absent-Elements)
+* [](Special-Weak-Emphasis)
+* [](Special-Strong-Emphasis)
+
+## PM Elements that are Absent from AMDL
+
+* [](Strikeout)
 
 ## See Also
 

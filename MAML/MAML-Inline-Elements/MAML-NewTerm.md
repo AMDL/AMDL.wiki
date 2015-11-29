@@ -2,17 +2,13 @@
 
 ## AMDL Mapping
 
-The `<newTerm>` element directly maps to the [](New-Term) element.
+The `<newTerm>` element directly maps to [](New-Term).
 
 ## Example
 
 ```AMDL
 [This](@this) is self-referential.
 ```
-
-## Example Output
-
-[This](@this) is self-referential.
 
 ## amdl2maml Support
 

@@ -1,14 +1,16 @@
-The topics in this section detail the AMDL syntax and semantics of inline elements.
+The topics in this section detail the AMDL syntax and semantics of [inline elements](@inline-elements).
 
 # Inline Elements
 
 ## Inline Elements
 
-* [](Emphasis)
 * [](New-Term)
+* [](Ordinary-Strong-Emphasis)
+* [](Ordinary-Weak-Emphasis)
 * [](Subscript)
 * [](Superscript)
-* [](Strong-Emphasis)
+* [](Special-Strong-Emphasis)
+* [](Special-Weak-Emphasis)
 
 ## See Also
 

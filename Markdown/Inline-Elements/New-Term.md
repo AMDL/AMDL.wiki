@@ -1,4 +1,4 @@
-This topic details the AMDL syntax and semantics of the New Term element.
+This topic details the AMDL syntax and semantics of [new term](@new-term)s.
 
 New Term
 ========
