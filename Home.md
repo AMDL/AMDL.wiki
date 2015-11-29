@@ -7,7 +7,7 @@ Combine the power of Sandcastle with the humanity of Markdown and YAML.
 
 ## Status
 
-In active development as of November 23 2015.
+In active development as of November 29 2015.
 
 ## Design Principles
 
@@ -22,10 +22,10 @@ Detailed [here](Design-Principles).
 * [Map MAML to AMDL](MAML)
 * [Convert AMDL to MAML](amdl2maml)
 * [Convert MAML to AMDL](maml2amdl)
-* Fork BuildAssembler into an AMDL BuildAssembler
-* Have SHFB adopt the AMDL BuildAssembler
-* Have SHFB drop support for the MAML BuildAssembler
-* Watch MAML die and piss on its grave
+* [Edit AMDL](amdl-Editor)
+* SHFB adopt AMDL
+* SHFB drop support for MAML and GUIDs
+* MAML and GUIDs become obscure Sandcastle implementation details
 
 ## Thanks
 
