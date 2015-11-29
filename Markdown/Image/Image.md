@@ -9,7 +9,7 @@ Embed an image in a document.
 
 A link immediately preceded by a `!` character; formalized syntax TBD.
 
-An image appearing as the sole entity in its block _should_ be interpreted as a _block image_; otherwise, it _should_ be interpreted as an _inline image_.
+An image appearing as the sole entity in its block _should_ be interpreted as a [block image](@block-image); otherwise, it _should_ be interpreted as an [inline image](@inline-image).
 
 The link text of a block image _should_ be interpreted as the image's caption.
 If no link text is specified, a captionless image _should_ be generated.

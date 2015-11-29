@@ -1,10 +1,11 @@
-The topics in this section detail the syntax and the AMDL semantics of inline elements.
+The topics in this section detail the AMDL syntax and semantics of inline elements.
 
 # Inline Elements
 
 ## Inline Elements
 
 * [](Emphasis)
+* [](New-Term)
 * [](Subscript)
 * [](Superscript)
 * [](Strong-Emphasis)

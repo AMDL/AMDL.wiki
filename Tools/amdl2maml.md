@@ -42,9 +42,10 @@ The following entities are currently partially or fully supported:
 1. Inline internal, local and code links.
 1. Inline URI and email links.
 1. Block and inline [images](Image).
-1. Block and inline HTML.
+1. [](New-Term).
 1. [](Emphasis) and [](Strong-Emphasis).
 1. [](Subscript) and [](Superscript).
+1. Block and inline HTML.
 
 The following is an **incomplete** list of missing entities:
 
