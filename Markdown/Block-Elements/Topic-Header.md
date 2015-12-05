@@ -66,7 +66,7 @@ Topic Header
 ## Example Output
 
 1. This topic's header.
-2. The header of the [](Headers) topic.
+2. The header of the [](Block-Elements) topic.
 
 ## Attributes
 
@@ -120,7 +120,7 @@ Partial, pending parser modification.
 
 ### Concepts
 [](Topic-Metadata)
-[](Headers)
+[](Block-Elements)
 
 ### Other Resources
 [](MAML-Summary)

@@ -9,7 +9,6 @@ the latter shall take precedence, unless explicitly noted otherwise.
 
 ## Elements Shared by AMDL and PM
 
-* [](Headers)
 * [](Block-Elements)
 * [](Inline-Elements)
 * [](Links)
