@@ -4,6 +4,8 @@ The topics in this section detail the AMDL syntax and semantics of [inline eleme
 
 ## Inline Elements
 
+* [](Inline-Code)
+* [](Math)
 * [](New-Term)
 * [](Ordinary-Strong-Emphasis)
 * [](Ordinary-Weak-Emphasis)

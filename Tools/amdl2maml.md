@@ -38,13 +38,16 @@ The following entities are currently partially or fully supported:
 1. Topic summaries and introductions.
 1. Paragraphs, quotes and soft and hard line breaks.
 1. Ordered, bulleted and unbulleted lists.
-1. Fenced, indented and inline code.
-1. Inline internal, local and code links.
+1. [Alerts](Alert).
+1. [Fenced](Fenced-Code) and [indented](Indented-Code) code blocks.
+1. [Commands](Indented-Code#command) with [parameters](Indented-Code#command-parameters) and [switches](Indented-Code#command-switches).
+1. [Inline code](Inline-Code).
+1. Inline internal, local and [code](Code-Links) links.
 1. Inline URI and email links.
 1. Block and inline [images](Image).
-1. [](New-Term).
 1. Ordinary [weak](Ordinary-Weak-Emphasis) and [strong](Ordinary-Strong-Emphasis) emphases.
 1. Special [weak](Special-Weak-Emphasis) and [strong](Special-Strong-Emphasis) emphases.
+1. [math](Math) and [new term](New-Term).
 1. [](Subscript) and [](Superscript).
 1. Block and inline HTML.
 

@@ -1,8 +1,8 @@
-The topics in this section detail the AMDL syntax and semantics of [links](@links).
+The topics in this section detail the AMDL syntax and semantics of [link](@link) elements.
 
-# Links
+# Link Elements
 
-## Links
+## Link Elements
 
 * [](Code-Links)
 

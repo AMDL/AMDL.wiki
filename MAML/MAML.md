@@ -1,6 +1,6 @@
 # MAML
 
-The topics in this section will detail the elements listed in the [MAML Guide],
+The topics in this section will detail the elements listed in the [MAML],
 their mapping to AMDL (if any), and the level of support provided for them by [amdl2maml](amdl2maml).
 
 ## MAML
@@ -15,4 +15,4 @@ their mapping to AMDL (if any), and the level of support provided for them by [a
 [](Markdown)
 
 ### Other Resources
-[MAML Guide]: http://ewsoftware.github.io/MAMLGuide "Sandcastle MAML Guide"
+[MAML]: http://ewsoftware.github.io/MAMLGuide "Sandcastle MAML Guide"

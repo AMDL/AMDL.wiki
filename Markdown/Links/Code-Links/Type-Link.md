@@ -1,5 +1,13 @@
 # Type Link
 
+## Syntax
+
+TBD.
+
+:::
+The link target cannot contain spaces.
+:::
+
 ## Examples
 
 ```AMDL

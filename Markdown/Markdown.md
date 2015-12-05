@@ -2,8 +2,10 @@
 
 The topics in this section detail the AMDL syntax and semantics of its [Markdown elements](@markdown).
 
-**Note:** In all occurrences of _Syntax_ section contents contradicting any part of [CommonMark]
+:::note
+In all occurrences of _Syntax_ section contents contradicting any part of [CommonMark]
 the latter shall take precedence, unless explicitly noted otherwise.
+:::
 
 ## Elements Shared by AMDL and PM
 
@@ -17,6 +19,7 @@ the latter shall take precedence, unless explicitly noted otherwise.
 
 ## AMDL Elements Added on Top of PM
 
+* [](Alert)
 * [](Special-Weak-Emphasis)
 * [](Special-Strong-Emphasis)
 

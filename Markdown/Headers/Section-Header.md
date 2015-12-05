@@ -14,25 +14,25 @@ Section headers serve the following purposes:
 
 ## Syntax
 
-Two header syntaxes are accepted:
+Two header syntaxes are defined:
 
-### 1. setext-Style Section Header:
+### 1. [setext-Style Section Header](@setext-section-header):
 
-- A line consisting of:
+1. a line consisting of
 
    1. zero to three space characters, followed by
    2. text, followed by,
-   3. optionally, an attribute enclosure,
+   3. optionally, an attribute enclosure;
    
-- followed by a line consisting of:
+2. a line consisting of
 
    1. zero to three space characters, followed by,
    2. one or more `-` characters, followed by,
    3. optionally, any number of space characters.
 
-### 2. ATX-Style Section Header:
+### 2. [ATX-Style Section Header](@atx-section-header):
 
-- A line consisting of:
+1. a line consisting of
 
    1. optionally, up to three space characters, followed by
    2. two to six `#` characters, followed by
@@ -72,16 +72,9 @@ Examples
 
 Sections can be assigned attributes through _attribute enclosures_ using the following syntax:
 
-```AMDL
-	{#identifier .class1 .class2 name1=value1 name2=value2 ...}
-```
+	{#identifier .class1 .class2 name1="value1" name2="value2" ...}
 
-All attribute values containing spaces, braces (`{` and `}`), or backslashes (`\`) _must_ either
-
-1. be enclosed in matching `'` or `"` characters, or
-2. have all occurrences of these characters escaped, i.e. preceded by a `\` character.
-
-Section headers define the following attributes:
+The following attributes are defined:
 
 ### `identifier`
   - a string value used for resolving local links to the section.
@@ -94,12 +87,12 @@ Section headers define the following attributes:
   
 ### `outlineDepth`
   - an integer value indicating the maximum depth of the automatic section outline, if one is generated.
-  If no attribute value is specified, a zero-depth outline _should_ be generated.
+    If no attribute value is specified, a zero-depth outline _should_ be generated.
 
 ### `outlineLead`
   - a string value that will be used as the lead-in text rendered before the automatic outline, if one is generated.
-  If an empty string is specified, the lead-in text _should_ be omitted.
-  If no attribute value is specified, a default lead-in text _may_ be used.
+    If an empty string is specified, the lead-in text _should_ be omitted.
+    If no attribute value is specified, a default lead-in text _may_ be used.
 
 ### `noSeeAlso`
   - a boolean value indicating whether the _See Also_ sub-section will be excluded from the automatic section outline, if both are generated.
@@ -126,6 +119,7 @@ Partial, pending parser modification.
 [](Headers)
 
 ### Other Resources
+[](MAML-Title)
 [](MAML-Introduction)
 [](Topic-Header)
 

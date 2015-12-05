@@ -4,7 +4,10 @@ The topics in this section detail the AMDL syntax and semantics of [block elemen
 
 ## Block Elements
 
+* [](Alert)
 * [](Definition-List)
+* [](Fenced-Code)
+* [](Indented-Code)
 
 ## See Also
 ### Concepts
