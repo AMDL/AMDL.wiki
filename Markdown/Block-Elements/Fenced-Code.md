@@ -69,25 +69,29 @@ Tilde code block
 
 ## Attributes
 
-Fenced code blocks can be assigned attributes through _attribute enclosures_ using the following syntax:
+Fenced code blocks may be assigned attributes through _attribute enclosures_ using the following syntax:
 
-	{#identifier .class1 .class2 name1="value1" name2="value2" ...}
+	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 
 The following attributes are defined:
 
-### `identifier`
+### _`identifier`_
   - a string value used for resolving links to the block.
     If no value is specified, a unique identifier will be derived from:
+
 	1. the value of the [title](#title) attribute, or
 	1. the value of the [language](#language) attribute, or
 	1. `code`.
 
-### `class`
-  * `numberLines` - equivalent to specifying `true` as the value of [`numberLines`](#numberLines), or
-  * language - equivalent to specifying the value of [`language`](#language).
+### _`class`_
+  - any of the following:
+
+    * `numberLines` - equivalent to specifying `true` as the value of [`numberLines`](#numberLines)
+    * language - equivalent to specifying the value of [`language`](#language).
 
 ### `language`
   - one of the following:
+
     * `C`
     * `C++` or `cpp`
     * `C#` or `CSharp`

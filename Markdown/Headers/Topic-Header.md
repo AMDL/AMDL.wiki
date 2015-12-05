@@ -70,18 +70,21 @@ Topic Header
 
 ## Attributes
 
-Topics can be assigned attributes through _attribute enclosures_ using the following syntax:
+Topics may be assigned attributes through _attribute enclosures_ using the following syntax:
 
-	{#identifier .class1 .class2 name1="value1" name2="value2" ...}
+	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 
 The following attributes are defined:
 
-### `identifier`
+### _`identifier`_
   - a globally unique string value used for resolving internal links to the topic.
     If no value is specified, a unique identifier will be assigned based on the topic file name; detailed algorithm TBD.
 
+### _`class`_
+  - Ignored.
+
 ### `autoOutline`
-  - a boolean value indicating whether an automatic topic outline should be generated.
+  - a Boolean value indicating whether an automatic topic outline should be generated.
     If no attribute value is specified, a topic outline _should_ be generated for a topic with a setext-style header,
 	and _should not_ be generated for a section with an ATX-style header.
   
@@ -95,11 +98,9 @@ The following attributes are defined:
     If no attribute value is specified, a default lead-in text _may_ be used.
 
 ### `noSeeAlso`
-  - a boolean value indicating whether the top-level _See Also_ section will be excluded from the automatic topic outline, if both are generated.
+  - a Boolean value indicating whether the top-level _See Also_ section will be excluded from the automatic topic outline, if both are generated.
     If no attribute value is specified, the top-level _See Also_ section _should_ be excluded if it has an ATX-style header,
     and _shoud not_ be excluded if it has a setext-style header.
-
-Class specifications _should_ be ignored, but _must_ be accepted as valid input.
 
 ## Differences from PM
 
