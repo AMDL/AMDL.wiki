@@ -5,37 +5,42 @@ Math
 
 ## Function
 
-TBD.
+Denote a mathematical expression.
 
 ## Syntax
 
-TBD.
+A math element consists of:
+
+1. a `$` character, followed by
+1. _formatted text_, followed by
+1. a `$` character.
+
+:::
+The formatted text must not start with space, a digit or a `$` character, and it must not end with space.
+:::
 
 ## Example
 
 ```AMDL
-$E=mc^2^$
+$Just my $0.02$.
 ```
 
 ## Example Output
 
-$E=mc^2^$
+$Just my $0.02$.
 
 ## Differences from PM
 
-1. PM treats the contents of _math_ elements as having TeX syntax.
+1. PM treats the contents of math elements as having TeX syntax.
 
 ## amdl2maml Support
 
-Partial.
-
-### Limitations
-
-1. Opening digits are accepted.
+Complete.
 
 ## See Also
 
 ### Other Resources
-[Pandoc]: http://pandoc.org/README.html#math "Pandoc's Markdown: Math"
 [](MAML-Math)
 [](Inline-Elements)
+
+[Pandoc]: http://pandoc.org/README.html#math "Pandoc's Markdown: Math"
