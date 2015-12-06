@@ -32,6 +32,6 @@ Detailed [here](Design-Principles).
 * Kārlis Gaņģis for [CommonMark.NET](https://github.com/Knagis/CommonMark.NET) and for his great help and patience, and
 * Kevin Montrose for his help and patience
 
-## See Also
-### Tasks
+:::tasks
 [](HowTo)
+:::

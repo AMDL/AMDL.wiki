@@ -15,29 +15,29 @@ Two fenced code block syntaxes are defined:
 
    1. a line consisting of
 
-      1. _n_&nbsp;`` ` `` characters where _n_ ≥ 3, followed by,
+      1. _n_ backticks (`` ` ``) where _n_ ≥ 3, followed by,
 	  2. optionally, a _language_ value, followed by,
 	  3. optionally, an attribute enclosure;
 
    2. _fenced code_, consisting of any number of lines, where each line
 
-      1. does *not* start with _l_&nbsp;`` ` `` characters where _l_ ≥ _n_;
+      1. does *not* start with _l_ `` ` `` characters where _l_ ≥ _n_;
 
-   3. a line starting with _m_&nbsp;`` ` `` characters where _m_ ≥ _n_.
+   3. a line starting with _m_ `` ` `` characters where _m_ ≥ _n_.
 
 ### 2. [Tilde Code Block](@Tilde-Code-Block):
 
    1. a line consisting of
    
-      1. _n_&nbsp;`~` characters where _n_ ≥ 3, followed by,
+      1. _n_ tildes (`~`) where _n_ ≥ 3, followed by,
 	  2. optionally, a _language_ value, followed by,
 	  3. optionally, an attribute enclosure;
 
    2. _fenced code_, consisting of any number of lines, where each line
 
-      1. does *not* start with _l_&nbsp;`~` characters where _l_ ≥ _n_;
+      1. does *not* start with _l_ `~` characters where _l_ ≥ _n_;
 
-   3. a line starting with _m_&nbsp;`~` characters where _m_ ≥ _n_.
+   3. a line starting with _m_ `~` characters where _m_ ≥ _n_.
 
 ## Examples
 
@@ -138,11 +138,15 @@ The following attributes are defined:
   - a Boolean value indicating whether `see` tags should be rendered as clickable links.
     If no value is specified, the `see` tags shall be rendered as literal text.
 
-## [Nested Code Blocks](@nested-code-blocks)
+## Nested Code Blocks
 
-One or more nested blocks may be included in a fenced code block by using a different delimiter
-(i.e., `~` if `` ` `` was used in the enclosing block, and vice versa).
+One or more [nested code blocks](@nested-code-blocks) may be included in a fenced code block by using a different delimiter
+(i.e., tildes if backticks were used in the enclosing block, and vice versa).
 This allows importing code from multiple sources/regions into a single code block.
+
+:::
+No nesting beyond a single level is permitted.
+:::
 
 ### Example
 

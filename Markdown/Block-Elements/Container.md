@@ -1,0 +1,88 @@
+﻿[Containers](@container) may be used for enclosing topic-specific content. 
+
+Container
+=========
+
+## Syntax
+
+1. a line consisting of
+
+   1. _n_ colons (`:`) where _n_ ≥ 3, followed by
+   2. a _class_ attribute value;
+
+2. _content_ consisting of any number of lines, where each line
+
+   1. does *not* start with _l_ colons where _l_ ≥ _n_;
+
+3. a line starting with _m_ colons where _m_ ≥ _n_.
+
+If no class is specified, or if the specified class is unsupported by the specific topic type, the container will be interpreted as an [alert](Alert).
+
+:::
+The _class_ attribute is case-sensitive.
+:::
+
+## Classes
+
+The classes listed below are supported by all topic types.
+Any classes additionally supported by a specific topic type are listed in the corresponding [](Topic-Types) topic.
+
+TBD.
+
+## Differences from PM
+
+1. No container elements exist in PM.
+
+## amdl2maml Support
+
+Partial, pending parser modification.
+
+### Limitations
+
+1. Containers can only contain inline elements.
+
+<!--
+## Example
+
+```AMDL
+::::relatedTopics
+
+:::concepts
+[](Markdown)
+:::
+
+:::tasks
+[](Howto)
+:::
+
+:::otherResources
+[](Alert)
+:::
+
+::::
+```
+
+:::
+Nested containers impair readability, and should therefore be avoided.
+:::
+
+## Example Output
+
+::::relatedTopics
+
+:::concepts
+[](Markdown)
+:::
+
+:::tasks
+[](HowTo)
+:::
+
+:::otherResources
+[](Alert)
+:::
+
+::::
+-->
+
+[markdown-it]: https://github.com/markdown-it/markdown-it

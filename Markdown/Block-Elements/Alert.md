@@ -11,14 +11,14 @@ TBD
 
 1. a line consisting of
 
-   1. _n_&nbsp;`:` characters where _n_ ≥ 3, followed by,
+   1. _n_ colons (`:`) where _n_ ≥ 3, followed by,
    2. optionally, a _class_ attribute value;
 
 2. _alert contents_, consisting of any number of lines, where each line
 
-   1. does *not* start with _l_&nbsp;`:` characters where _l_ ≥ _n_;
+   1. does *not* start with _l_ colons where _l_ ≥ _n_;
 
-3. a line starting with _m_&nbsp;`:` characters where _m_ ≥ _n_.
+3. a line starting with _m_ colons characters where _m_ ≥ _n_.
 
 ## Examples
 
