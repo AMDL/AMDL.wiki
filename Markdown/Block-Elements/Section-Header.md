@@ -116,12 +116,10 @@ Partial, pending parser modification.
 
 ## See Also
 
-### Concepts
-[](Block-Elements)
-
 ### Other Resources
 [](MAML-Title)
 [](MAML-Introduction)
 [](Topic-Header)
+[](Block-Elements)
 
 [PM]: http://pandoc.org/README.html#headers "Pandoc's Markdown: Headers"

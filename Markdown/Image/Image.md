@@ -70,11 +70,9 @@ Manually edit the image's properties in the SHFB project.
 
 ## See Also
 
-### Concepts
-[](Markdown)
-
-### Other Resources
 [](MAML-MediaLink)
 [](MAML-MediaLinkInline)
+[](MAML-Media-Elements)
+[](Markdown)
 
 [Pandoc]: (http://pandoc.org/README.html#images) "Pandoc's Markdown: Images"

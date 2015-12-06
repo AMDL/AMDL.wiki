@@ -118,12 +118,10 @@ Partial, pending parser modification.
 
 ## See Also
 
-### Concepts
-[](Topic-Metadata)
-[](Block-Elements)
-
 ### Other Resources
 [](MAML-Summary)
 [](Section-Header)
+[](Topic-Metadata)
+[](Block-Elements)
 
 [PM]: http://pandoc.org/README.html#headers "Pandoc's Markdown: Headers"

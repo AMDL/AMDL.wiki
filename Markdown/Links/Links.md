@@ -8,5 +8,4 @@ The topics in this section detail the AMDL syntax and semantics of [link](@link)
 
 ## See Also
 
-### Concepts
 [](Markdown)

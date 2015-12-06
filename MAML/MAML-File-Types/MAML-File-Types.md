@@ -12,5 +12,5 @@ Select one of the topics below to learn more about a particular file type.
 
 ## See Also
 
-### Concepts
+[](Structure)
 [](MAML)

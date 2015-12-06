@@ -10,6 +10,4 @@ type: general
 
 ## See Also
 
-### Concepts
-
 [](Topic-Types)

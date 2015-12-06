@@ -10,6 +10,4 @@ type: empty
 
 ## See Also
 
-### Concepts
-
 [](Topic-Types)

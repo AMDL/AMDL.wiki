@@ -75,11 +75,10 @@ Ideally, ``amdl2maml`` should be able to produce an SHFB project without human i
 
 ## See Also
 
-### Concepts
-[](Tools)
-
 ### Other Resources
 [](maml2amdl)
+[](Tools)
+
 [amdl2maml on GitHub](https://github.com/AMDL/amdl2maml)
 [AMDL fork of CommonMark.NET](https://github.com/AMDL/CommonMark.NET)
 [AMDL fork of PCLStorage](https://github.com/AMDL/PCLStorage)

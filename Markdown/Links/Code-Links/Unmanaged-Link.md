@@ -38,5 +38,4 @@ Partial, pending parser modification.
 ### Other Resources
 [](MAML-UnmanagedCodeEntityReference)
 
-### Concepts
 [](Code-Links)

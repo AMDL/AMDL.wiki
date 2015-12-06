@@ -1,9 +1,9 @@
 # Markdown
 
-The topics in this section detail the AMDL syntax and semantics of its [Markdown elements](@markdown).
+The topics in this section detail the AMDL syntax and semantics of its [Markdown](@markdown) elements.
 
 :::note
-In all occurrences of _Syntax_ section contents contradicting any part of [CommonMark]
+In any occurrence of a _Syntax_ section contents coming in conflict with any part of the [CommonMark]
 the latter shall take precedence, unless explicitly noted otherwise.
 :::
 
@@ -26,10 +26,9 @@ the latter shall take precedence, unless explicitly noted otherwise.
 
 * [](Strikeout)
 
+
 ## See Also
 
-### Concepts
 [](MAML)
 
-### Other Resources
-[CommonMark]: http://spec.commonmark.org/0.22/ "The CommonMark Specification, Revision 0.22"
+[CommonMark]: http://spec.commonmark.org/0.22/ "CommonMark Specification, Revision 0.22"

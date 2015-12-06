@@ -12,6 +12,5 @@ Select one of the topics below to learn more about a particular block element.
 * [](MAML-Title)
 
 ## See Also
-
-### Concepts
+[](Block-Elements)
 [](MAML)

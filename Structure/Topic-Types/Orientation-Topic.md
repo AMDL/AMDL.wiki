@@ -10,6 +10,4 @@ type: orientation
 
 ## See Also
 
-### Concepts
-
 [](Topic-Types)

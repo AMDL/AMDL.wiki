@@ -19,6 +19,5 @@ Select one of the topics below to learn more about a particular inline element.
 * [](MAML-UnmanagedCodeEntityReference)
 
 ## See Also
-
-### Concepts
+[](Inline-Elements)
 [](MAML)

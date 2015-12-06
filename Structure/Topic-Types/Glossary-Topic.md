@@ -10,6 +10,4 @@ type: glossary
 
 ## See Also
 
-### Concepts
-
 [](Topic-Types)

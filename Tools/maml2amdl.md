@@ -14,6 +14,4 @@ Page created.
 
 ### Other Resources
 [](amdl2maml)
-
-### Concepts
 [](Tools)

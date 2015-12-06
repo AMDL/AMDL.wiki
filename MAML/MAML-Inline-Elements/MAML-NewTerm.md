@@ -16,8 +16,5 @@ Complete.
 
 ## See Also
 
-### Concepts
-[](MAML-Inline-Elements)
-
-### Other Resources
 [](New-Term)
+[](MAML-Inline-Elements)

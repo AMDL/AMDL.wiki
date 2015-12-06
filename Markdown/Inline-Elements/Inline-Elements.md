@@ -15,6 +15,5 @@ The topics in this section detail the AMDL syntax and semantics of [inline eleme
 * [](Special-Weak-Emphasis)
 
 ## See Also
-
-### Concepts
+[](MAML-Inline-Elements)
 [](Markdown)

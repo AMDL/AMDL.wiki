@@ -1,9 +1,5 @@
 # Topic File
 
-Quote the [MAML Guide]:
-
-> If you are using a tool such as the Sandcastle Help File Builder, only the topic file information will be of interest to you.
-
 ## Document Types
 
 * Conceptual
@@ -29,6 +25,5 @@ Quote the [MAML Guide]:
 ## See Also
 
 ### Other Resources
+[](Topic-Types)
 [](MAML-File-Types)
-
-[MAML Guide]: http://ewsoftware.github.io/MAMLGuide "Sandcastle MAML Guide"

@@ -31,10 +31,8 @@ Complete.
 
 ## See Also
 
-### Concepts
-[](Inline-Elements)
-
 ### Other Resources
 [](MAML-NewTerm)
+[](Inline-Elements)
 
 [PM]: http://pandoc.org/README.html "Pandoc's Markdown"

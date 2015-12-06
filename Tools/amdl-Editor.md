@@ -12,5 +12,4 @@ Page created.
 
 ## See Also
 
-### Concepts
 [](Tools)

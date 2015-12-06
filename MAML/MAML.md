@@ -11,8 +11,6 @@ their mapping to AMDL (if any), and the level of support provided for them by [a
 * [](MAML-Media-Elements)
 
 ## See Also
-### Concepts
 [](Markdown)
 
-### Other Resources
 [MAML]: http://ewsoftware.github.io/MAMLGuide "Sandcastle MAML Guide"
