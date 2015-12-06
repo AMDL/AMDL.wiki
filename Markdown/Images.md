@@ -128,4 +128,4 @@ Manually edit the image's properties in the SHFB project.
 [](MAML-Media-Elements)
 [](Markdown)
 
-[Pandoc]: (http://pandoc.org/README.html#images) "Pandoc's Markdown: Images"
+[PM]: http://pandoc.org/README.html#images "Pandoc's Markdown: Images"

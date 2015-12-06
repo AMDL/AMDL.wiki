@@ -68,4 +68,4 @@ Complete.
 [](Fenced-Code)
 [](Block-Elements)
 
-[PM]: (http://pandoc.org/README.html#indented-code-blocks) "Pandoc's Markdown: Indented Code Blocks"
+[PM]: http://pandoc.org/README.html#indented-code-blocks "Pandoc's Markdown: Indented Code Blocks"
