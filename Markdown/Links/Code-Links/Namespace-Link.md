@@ -1,4 +1,7 @@
-# Namespace Link
+[Namespace links](@namespace-link) are used for referencing namespaces containing managed types.
+
+Namespace Link
+==============
 
 ## Syntax
 
@@ -23,6 +26,9 @@ The link target cannot contain spaces.
 [](N:Amdl.Maml.Converter)
 
 [AMDL To MAML Converter classes and enumerations](N:Amdl.Maml.Converter)
+
+## Differences from PM
+1. PM does not define code link elements.
 
 ## amdl2maml Support
 Partial, pending parser modification.

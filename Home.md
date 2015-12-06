@@ -7,7 +7,7 @@ Combine the power of Sandcastle with the humanity of Markdown and YAML.
 
 ## Status
 
-In active development as of December 5 2015.
+In active development as of December 6 2015.
 
 ## Design Principles
 

@@ -1,4 +1,7 @@
-# Unmanaged Link
+[Unmanaged links](@unmanaged-link) are used for referencing unmanaged code entities.
+
+Unmanaged Link
+==============
 
 ## Syntax
 
@@ -9,7 +12,7 @@ The link target cannot contain spaces.
 :::
 
 :::
-This element does not result in an actual link to the referenced item.
+Unmanaged link elements are not rendered as actual links.
 :::
 
 ## Example
@@ -21,6 +24,9 @@ This element does not result in an actual link to the referenced item.
 ## Example Output
 
 [](U:SetWindowPlacement)
+
+## Differences from PM
+1. PM does not define code link elements.
 
 ## amdl2maml Support
 Partial, pending parser modification.
