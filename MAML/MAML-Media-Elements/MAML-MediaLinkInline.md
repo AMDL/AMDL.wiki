@@ -2,7 +2,7 @@
 
 ## AMDL Mapping
 
-The `<mediaLinkInline>` element maps to _Inline Image_, see [](Image).
+The `<mediaLinkInline>` element maps to [inline image](Images#inline-image).
 
 ## Example
 
@@ -14,15 +14,14 @@ This is an inline image:
 
 ## amdl2maml Support
 
-Limited.
+Partial.
 
 ### Limitations
-1. Alt text is discarded.
+1. Alt text is unsupported.
 
 ### Current Workaround
 Manually edit the image properties in the SHFB project.
 
 ## See Also
 ### Other Resources
-[](Image)
 [](MAML-Media-Elements)

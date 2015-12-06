@@ -86,7 +86,8 @@ The following attributes are defined:
 ### _`class`_
   - any of the following:
 
-    * `numberLines` - equivalent to specifying `true` as the value of [`numberLines`](#numberLines)
+    * `command` - the content will be rendered as a _command_ (without inner formatting).
+    * `numberLines` - equivalent to specifying `true` as the value of [`numberLines`](#numberLines).
     * language - equivalent to specifying the value of [`language`](#language).
 
 ### `language`

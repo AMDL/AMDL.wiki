@@ -2,7 +2,11 @@
 
 ## AMDL Mapping
 
-The `<mediaLink>` element maps to _Block Image_, see [](Image).
+1. The `<mediaLink>` element maps to [block image](Images#block-image).
+1. The `placement` attribute of the `<image>` element maps to [placement](Images#placement).
+1. The `<caption>` element text maps to [caption](Images#caption).
+1. The `placement` attribute of the `<caption>` element maps to [captionPlacement](Images#captionPlacement).
+1. The `lead` attribute of the `<caption>` element maps to [captionLead](Images#captionLead).
 
 ## Example
 
@@ -14,19 +18,17 @@ This is a block image:
 
 ## Notes
 
-The `placement` and `lead` attributes are unmapped.
-
 ## amdl2maml Support
 
-Limited.
+Partial, pending parser modification.
 
 ### Limitations
-1. Alt text is discarded.
+1. Alt text is unsupported.
+1. Attributes are unsupported.
 
 ### Current Workaround
 Manually edit the image properties in the SHFB project.
 
 ## See Also
 ### Other Resources
-[](Image)
 [](MAML-Media-Elements)

@@ -44,7 +44,7 @@ The following entities are currently partially or fully supported:
 1. [Inline code](Inline-Code).
 1. Inline internal, local and [code](Code-Links) links.
 1. Inline URI and email links.
-1. Block and inline [images](Image).
+1. Block and inline [images](Images).
 1. Ordinary [weak](Ordinary-Weak-Emphasis) and [strong](Ordinary-Strong-Emphasis) emphases.
 1. Special [weak](Special-Weak-Emphasis) and [strong](Special-Strong-Emphasis) emphases.
 1. [math](Math) and [new term](New-Term).
