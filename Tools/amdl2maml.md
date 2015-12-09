@@ -6,22 +6,24 @@ This topic describes the AMDL to MAML Converter, a.k.a. ``amdl2maml``.
 
 Provide a means of feeding AMDL topics into existing tools (i.e., SHFB).
 
-## About
+## Building
 
-This site is built *(semi-automatically)* from AMDL.
+Dependencies are:
 
-### Dependencies
+### Converter
 
-A build requires the following:
+1. Metadata (TBD).
+1. [CommonMark.NET].
+1. [PCLStorage].
 
-1. A [forked CommonMark.NET](https://github.com/AMDL/CommonMark.NET).
-1. A [forked PCLStorage](https://github.com/AMDL/PCLStorage).
+### Converter.Console
+
+1. [PCLStorage] targeting .NET Framework.
+1. Ditto.CommandLine (TBD).
 
 ## Status
 
 ### Topic Types
-
-The following topic types are currently supported:
 
 1. [](Empty-Topic)
 1. [](General-Topic)
@@ -31,16 +33,14 @@ The following topic types are currently supported:
 
 ### Entities
 
-The following entities are currently partially or fully supported:
-
 1. Sections and subsections, including _See Also_.
 1. Topic and section outlines from setext-style headers.
 1. Topic summaries and introductions.
 1. Paragraphs, quotes and soft and hard line breaks.
 1. Ordered, bulleted and unbulleted lists.
-1. [Alerts](Alert).
+1. [Alerts](Alert) and [containers](Container).
 1. [Fenced](Fenced-Code) and [indented](Indented-Code) code blocks.
-1. [Commands](Indented-Code#command) with [parameters](Indented-Code#command-parameters) and [switches](Indented-Code#command-switches).
+1. [Commands](Indented-Code#command), including [parameters](Indented-Code#command-parameters) and [switches](Indented-Code#command-switches).
 1. [Inline code](Inline-Code).
 1. Inline internal, local and [code](Code-Links) links.
 1. Inline URI and email links.
@@ -56,7 +56,7 @@ The following is an **incomplete** list of missing entities:
 1. Table.
 1. [](Definition-List).
 
-Ideally, ``amdl2maml`` should be able to produce an SHFB project without human intervention. Right now it can only read/write the content layout XML.
+Ideally, ``amdl2maml`` should produce an SHFB project without human intervention. Right now it can only read/write the content layout XML.
 
 ## Notice
 
@@ -79,6 +79,6 @@ Ideally, ``amdl2maml`` should be able to produce an SHFB project without human i
 [](maml2amdl)
 [](Tools)
 
-[amdl2maml on GitHub](https://github.com/AMDL/amdl2maml)
-[AMDL fork of CommonMark.NET](https://github.com/AMDL/CommonMark.NET)
-[AMDL fork of PCLStorage](https://github.com/AMDL/PCLStorage)
+[amdl2maml on GitHub]: https://github.com/AMDL/amdl2maml
+[CommonMark.NET]: https://github.com/AMDL/CommonMark.NET "AMDL fork of CommonMark.NET"
+[PCLStorage]: https://github.com/AMDL/PCLStorage "AMDL fork of PCLStorage"

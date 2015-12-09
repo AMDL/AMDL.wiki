@@ -14,18 +14,18 @@ The link target cannot contain spaces.
 ## Examples
 
 ```AMDL
-[M:Amdl.Maml.Converter.FolderIndexer.IndexAsync(System.String,System.Threading.CancellationToken)]
+[M:Amdl.Maml.Converter.LayoutIndexer.IndexAsync(Amdl.Maml.Converter.Paths,System.Threading.CancellationToken)]
 ```
 
 ```AMDL
-[Indexes the input folder](M:Amdl.Maml.Converter.FolderIndexer.IndexAsync(System.String,System.Threading.CancellationToken))
+[Indexes the content layout](M:Amdl.Maml.Converter.LayoutIndexer.IndexAsync(Amdl.Maml.Converter.Paths,System.Threading.CancellationToken))
 ```
 
 ## Example Output
 
-[](M:Amdl.Maml.Converter.FolderIndexer.IndexAsync(System.String,System.Threading.CancellationToken))
+[](M:Amdl.Maml.Converter.LayoutIndexer.IndexAsync(Amdl.Maml.Converter.Paths,System.Threading.CancellationToken))
 
-[Indexes the input folder](M:Amdl.Maml.Converter.FolderIndexer.IndexAsync(System.String,System.Threading.CancellationToken))
+[Indexes the content layout](M:Amdl.Maml.Converter.LayoutIndexer.IndexAsync(Amdl.Maml.Converter.Paths,System.Threading.CancellationToken))
 
 ## Attributes
 
@@ -63,7 +63,7 @@ Partial, pending parser modification.
 
 ### Current Workaround
 ```AMDL
-[](M:Amdl.Maml.Converter.FolderIndexer.IndexAsync(System.String,System.Threading.CancellationToken))
+[](M:Amdl.Maml.Converter.LayoutIndexer.IndexAsync(Amdl.Maml.Converter.Paths,System.Threading.CancellationToken))
 ```
 
 ## See Also

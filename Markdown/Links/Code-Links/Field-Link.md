@@ -14,18 +14,18 @@ The link target cannot contain spaces.
 ## Examples
 
 ```AMDL
-[F:Amdl.Maml.Converter.TopicType.General]
+[F:System.Threading.Tasks.TaskCreationOptions.LongRunning]
 ```
 
 ```AMDL
-[General topic](F:Amdl.Maml.Converter.TopicType.General)
+[A long-running task](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
 ```
 
 ## Example Output
 
-[](F:Amdl.Maml.Converter.TopicType.General)
+[](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
 
-[General topic](F:Amdl.Maml.Converter.TopicType.General)
+[A long-running task](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
 
 ## Attributes
 
