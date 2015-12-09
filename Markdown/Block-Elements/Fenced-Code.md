@@ -39,31 +39,25 @@ Two fenced code block syntaxes are defined:
 
    3. a line starting with _m_ `~` characters where _m_ ≥ _n_.
 
-## Examples
+## Example
 
-### 1. Backtick code block:
-
-~~~AMDL
-```
+~~~~AMDL
+``` First example
 Backtick code block
 ```
-~~~
 
-### 2. Tilde code block:
-
-```AMDL
-~~~
+~~~ Second example
 Tilde code block
 ~~~
-```
+~~~~
 
 ## Example Output
 
-```
+``` First example
 Backtick code block
 ```
 
-~~~
+~~~ Second example
 Tilde code block
 ~~~
 
@@ -86,9 +80,11 @@ The following attributes are defined:
 ### _`class`_
   - any of the following:
 
-    * `command` - the content will be rendered as a _command_ (without inner formatting).
-    * `numberLines` - equivalent to specifying `true` as the value of [`numberLines`](#numberLines).
-    * language - equivalent to specifying the value of [`language`](#language).
+    * _`language`_ - equivalent to specifying `language="`_`language`_`"`.
+    * `command` - the content will be rendered as a _command_ (no inner formatting allowed).
+	* `noRegionMarkers` - equivalent to specifying `noRegionMarkers="true"`.
+    * `numberLines` - equivalent to specifying `numberLines="true"`.
+	* `keepSeeTags` - equivalent to specifying `keepSeeTags="true"`.
 
 ### `language`
   - one of the following:

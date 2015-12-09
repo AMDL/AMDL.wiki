@@ -25,9 +25,13 @@ The _class_ attribute is case-sensitive.
 ## Classes
 
 The classes listed below are supported by all topic types.
-Any classes additionally supported by a specific topic type are listed in the corresponding [](Topic-Types) topic.
+Any classes supported by a specific topic type in addition to these are listed in the corresponding [](Topic-Types) topic.
 
-TBD.
+1. `relatedTopics` - equivalent to a _See Also_ section.
+1. `concepts` - equivalent to a _Concepts_ sub-section in a _See Also_ section.
+1. `otherResources` - equivalent to a _Other Resources_ sub-section in a _See Also_ section.
+1. `reference` - equivalent to a _Reference_ sub-section in a _See Also_ section.
+1. `tasks` - equivalent to a _Tasks_ sub-section in a _See Also_ section.
 
 ## Differences from PM
 

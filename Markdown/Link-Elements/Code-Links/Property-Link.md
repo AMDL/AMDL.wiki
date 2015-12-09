@@ -1,7 +1,7 @@
-[Field links](@field-link) are used for referencing member fields of managed types.
+[Property links](@property-link) are used for referencing member properties of managed types.
 
-Field Link
-==========
+Property Link
+=============
 
 ## Syntax
 
@@ -14,22 +14,22 @@ The link target cannot contain spaces.
 ## Examples
 
 ```AMDL
-[F:System.Threading.Tasks.TaskCreationOptions.LongRunning]
+[P:Amdl.Maml.Converter.TopicData.Type]
 ```
 
 ```AMDL
-[A long-running task](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
+[Topic type](P:Amdl.Maml.Converter.TopicData.Type)
 ```
 
 ## Example Output
 
-[](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
+[](P:Amdl.Maml.Converter.TopicData.Type)
 
-[A long-running task](F:System.Threading.Tasks.TaskCreationOptions.LongRunning)
+[Topic type](P:Amdl.Maml.Converter.TopicData.Type)
 
 ## Attributes
 
-A field link may be assigned attributes through an _attribute enclosure_ using the following syntax:
+A property link may be assigned attributes through an _attribute enclosure_ using the following syntax:
 
     {#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 
@@ -41,7 +41,7 @@ The following attributes are defined:
 ### _`class`_
 - any of the following:
 
-  * `qualifyHint` - equivalent to specifying `true` as the value of `qualifyHint`.
+  * `qualifyHint` - equivalent to specifying `qualifyHint="true"`.
 
 ### `qualifyHint`
 - a Boolean value indicating whether the name of the defining type will be included in the link text.
@@ -58,7 +58,7 @@ Partial, pending parser modification.
 
 ### Current Workaround
 ```AMDL
-[](F:Amdl.Maml.Converter.TopicType.General)
+[](P:Amdl.Maml.Converter.TopicData.Type)
 ```
 
 ## See Also

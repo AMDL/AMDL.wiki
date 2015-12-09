@@ -68,6 +68,24 @@ Examples
 1. The [Examples](#Examples) section.
 2. The [Syntax](#Syntax) section.
 
+## _See Also_ Sections
+
+If a top-level section is titled _See Also_ (case-sensitive), its contents shall be interpreted differently, i.e.
+
+1. all elements other than links and sub-sections shall be ignored, and
+1. all formatting shall be ignored.
+
+The following sub-section titles are recognized (case-sensitive):
+
+1. _Concepts_
+1. _Other Resources_
+1. _Tasks_
+1. _Reference_
+
+Links contained directly in the _See Also_ section, or in an unrecognized sub-section thereof, shall be placed in the _Other Resources_ sub-section.
+
+External links shall be placed in the _Other Resources_ sub-section.
+
 ## Attributes
 
 _Section attributes_ may be specified using the following syntax:
@@ -77,42 +95,42 @@ _Section attributes_ may be specified using the following syntax:
 The following attributes are defined:
 
 ### _`identifier`_
-  - a string value used for resolving local links to the section.
+  - a string value to be used for resolving local links to the section.
     If no value is specified, a unique identifier will be assigned based on the header text; detailed algorithm TBD.
 
 ### _`class`_
-  - Ignored.
+  - any of the following:
+    * `autoOutline` - equivalent to specifying `autoOutline="true"`.
 
 ### `autoOutline`
   - a Boolean value indicating whether an automatic section outline should be generated.
-    If no attribute value is specified, a section outline _should_ be generated for a section with an setex-style header,
-    and _should not_ be generated for a section with an ATX-style header.
+    If no attribute value is specified, a section outline shall be generated for a section with a _setex-style header_,
+    and shall not be generated for a section with an _ATX-style header_.
   
 ### `outlineDepth`
   - an integer value indicating the maximum depth of the automatic section outline, if one is generated.
-    If no attribute value is specified, a zero-depth outline _should_ be generated.
+    If no attribute value is specified, a zero-depth outline shall be generated.
 
 ### `outlineLead`
-  - a string value that will be used as the lead-in text rendered before the automatic outline, if one is generated.
-    If an empty string is specified, the lead-in text _should_ be omitted.
-    If no attribute value is specified, a default lead-in text _may_ be used.
-
-### `noSeeAlso`
-  - a Boolean value indicating whether the _See Also_ sub-section will be excluded from the automatic section outline, if both are generated.
-    If no attribute value is specified, the _See Also_ sub-section _should_ be excluded if it has an ATX-style header,
-    and _shoud not_ be excluded if it has a setext-style header.
+  - a string value to be used as the lead-in text rendered before the automatic outline, if one is generated.
+    If an empty string is specified, the lead-in text shall be omitted.
+    If no attribute value is specified, a default lead-in text shall be rendered.
 
 ## Differences from PM
 
-1. Class specifications are ignored.
+N/A.
 
 ## amdl2maml Support
 
 Partial, pending parser modification.
 
-### Limitations
+### Limitations:
 
 1. Attributes are unsupported.
+
+### Current Workarounds:
+
+1. Use different header syntaxes to affect automatic outline rendering.
 
 ## See Also
 

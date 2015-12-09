@@ -11,8 +11,8 @@ the latter shall take precedence, unless explicitly noted otherwise.
 
 * [](Block-Elements)
 * [](Inline-Elements)
-* [](Links)
-* [](Images)
+* [](Link-Elements)
+* [](Image-Elements)
 * Horizontal Rule
 * ...
 

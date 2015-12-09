@@ -41,7 +41,7 @@ The following attributes are defined:
 ### _`class`_
 - any of the following:
 
-  * `qualifyHint` - equivalent to specifying `true` as the value of `qualifyHint`.
+  * `qualifyHint` - equivalent to specifying `qualifyHint="true"`.
 
 ### `qualifyHint`
 - a Boolean value indicating whether the name of the defining type will be included in the link text.

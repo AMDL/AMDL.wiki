@@ -1,42 +1,22 @@
-This topic details the AMDL syntax and semantics of [images](@images).
+The [block image](@block-image) allows embedding a lone image in a document.
 
-Images
-======
-
-## Function
-
-Embed an image in a document.
+Block Image
+===========
 
 ## Syntax
 
-A link preceded by a `!` (_bang_) character, optionally followed by an attribute enclosure.
+A link preceded by a `!` (_bang_) character occurring by itself in a paragraph.
 
-An image occurring by itself in a paragraph will be rendered as a [block image](@block-image); otherwise, it will be rendered as an [inline image](@inline-image).
-
+:::
 The link text of a block image will be interpreted as the image's caption.
 If no link text is specified, a captionless image will be generated.
-
-:::tip
-Inserting a nonbreaking space after a lone image will cause it to be rendered as an inline image.
 :::
 
-## Examples
+:::tip
+Inserting a nonbreaking space after a lone image will cause it to be rendered as an [inline image](Inline-Image).
+:::
 
-### 1. Inline image 1:
-
-```AMDL
-This is an inline image:
-![](Castle.png "Pirate Sandcastle")
-```
-
-### 2. Inline image 2:
-
-```AMDL
-![](Castle.png "Pirate Sandcastle")
-is also an inline image.
-```
-
-### 3. Block image:
+## Example
 
 ```AMDL
 This is a block image:
@@ -46,25 +26,13 @@ This is a block image:
 
 ## Example Output
 
-### 1. Inline image 1:
-
-This is an inline image:
-![](Castle.png "Pirate Sandcastle")
-
-### 2. Inline image 2:
-
-![](Castle.png "Pirate Sandcastle")
-is also an inline image.
-
-### 3. Block image:
-
 This is a block image:
 
 ![Sandcastle](Castle.png "Pirate Sandcastle")
 
 ## Attributes
 
-_Image _attributes_ may be specified using the following syntax:
+_Block image attributes_ may be specified using the following syntax:
 
 	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 
@@ -77,6 +45,11 @@ The following attributes are defined:
 - any of the following:
 
   * `inline` - the image will be rendered as an _inline image_.
+  * `near` - equivalent to specifying `placement="near"`.
+  * `center` - equivalent to specifying `placement="center"`.
+  * `far` - equivalent to specifying `placement="far"`.
+  * `before` - equivalent to specifying `captionPlacement="before"`.
+  * `after` - equivalent to specifying `captionPlacement="after"`.
 
 ### `altText`
 - a string value that will be used as the alternate text.
@@ -108,24 +81,23 @@ The following attributes are defined:
 
 ## Differences from PM
 
-PM does not define image attributes.
+1. PM does not define image attributes.
 
 ## amdl2maml Support
 
 Partial, pending parser modification.
 
-### Limitations
+### Limitations:
 1. Alt text is unsupported.
 1. Attributes are unsupported.
 
-### Current Workaround
-Manually edit the image's properties in the SHFB project.
+### Current Workarounds:
+1. Manually edit the image's properties in the SHFB project.
+1. N/A
 
 ## See Also
 
 [](MAML-MediaLink)
-[](MAML-MediaLinkInline)
-[](MAML-Media-Elements)
-[](Markdown)
+[](Image-Elements)
 
 [PM]: http://pandoc.org/README.html#images "Pandoc's Markdown: Images"

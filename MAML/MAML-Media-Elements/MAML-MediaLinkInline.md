@@ -2,7 +2,7 @@
 
 ## AMDL Mapping
 
-The `<mediaLinkInline>` element maps to [inline image](Images#inline-image).
+The `<mediaLinkInline>` element directly maps to [](Inline-Image).
 
 ## Example
 
@@ -16,11 +16,11 @@ This is an inline image:
 
 Partial.
 
-### Limitations
+### Limitations:
 1. Alt text is unsupported.
 
-### Current Workaround
-Manually edit the image properties in the SHFB project.
+### Current Workarounds:
+1. Manually edit the image properties in the SHFB project.
 
 ## See Also
 ### Other Resources
