@@ -15,7 +15,7 @@ Two fenced code block syntaxes are defined:
 
    1. a line consisting of
 
-      1. _n_ backticks (`` ` ``) where _n_ ≥ 3, followed by,
+      1. _n_ `` ` `` (_backtick_) characters, where _n_ ≥ 3, followed by,
 	  2. optionally, a _language_ value, followed by,
 	  3. optionally, an attribute enclosure;
 
@@ -29,7 +29,7 @@ Two fenced code block syntaxes are defined:
 
    1. a line consisting of
    
-      1. _n_ tildes (`~`) where _n_ ≥ 3, followed by,
+      1. _n_ `~` (_tilde_) characters, where _n_ ≥ 3, followed by,
 	  2. optionally, a _language_ value, followed by,
 	  3. optionally, an attribute enclosure;
 
@@ -69,7 +69,7 @@ Tilde code block
 
 ## Attributes
 
-Fenced code blocks may be assigned attributes through _attribute enclosures_ using the following syntax:
+_Fenced code attributes_ maybe specified using the following syntax:
 
 	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 

@@ -7,14 +7,14 @@ Container
 
 1. a line consisting of
 
-   1. _n_ colons (`:`) where _n_ ≥ 3, followed by
+   1. _n_ `:` (_colon_) characters, where _n_ ≥ 3, followed by
    2. a _class_ attribute value;
 
 2. _content_ consisting of any number of lines, where each line
 
-   1. does *not* start with _l_ colons where _l_ ≥ _n_;
+   1. does *not* start with _l_ `:` characters where _l_ ≥ _n_;
 
-3. a line starting with _m_ colons where _m_ ≥ _n_.
+3. a line starting with _m_ `:` characters where _m_ ≥ _n_.
 
 If no class is specified, or if the specified class is unsupported by the specific topic type, the container will be interpreted as an [alert](Alert).
 

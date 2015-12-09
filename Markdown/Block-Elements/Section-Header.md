@@ -27,7 +27,7 @@ Two header syntaxes are defined:
 2. a line consisting of
 
    1. zero to three space characters, followed by,
-   2. one or more `-` characters, followed by,
+   2. one or more `-` (_hyphen_) characters, followed by,
    3. optionally, any number of space characters.
 
 ### 2. [ATX-Style Section Header](@atx-section-header):
@@ -35,7 +35,7 @@ Two header syntaxes are defined:
 1. a line consisting of
 
    1. optionally, up to three space characters, followed by
-   2. two to six `#` characters, followed by
+   2. two to six `#` (_hash_) characters, followed by
    3. one or more space characters, followed by
    4. text, followed by,
    5. optionally, any number of space characters followed by any number of `#` characters, followed by,
@@ -70,7 +70,7 @@ Examples
 
 ## Attributes
 
-Sections may be assigned attributes through _attribute enclosures_ using the following syntax:
+_Section attributes_ may be specified using the following syntax:
 
 	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 

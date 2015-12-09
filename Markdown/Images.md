@@ -9,7 +9,7 @@ Embed an image in a document.
 
 ## Syntax
 
-A link preceded by a `!` character, optionally followed by an attribute enclosure.
+A link preceded by a `!` (_bang_) character, optionally followed by an attribute enclosure.
 
 An image occurring by itself in a paragraph will be rendered as a [block image](@block-image); otherwise, it will be rendered as an [inline image](@inline-image).
 
@@ -64,7 +64,7 @@ This is a block image:
 
 ## Attributes
 
-Images may be assigned attributes through _attribute enclosures_ using the following syntax:
+_Image _attributes_ may be specified using the following syntax:
 
 	{#_identifier_ ._class1_ ._class2_ _name1_="_value1_" _name2_="_value2_" ...}
 
